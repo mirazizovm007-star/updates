@@ -1,116 +1,56 @@
 {
- "version": "0.4.1",
+ "version": "0.4.2",
  "date": "23.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.4.1/Pul-Oqimlari-0.4.1.exe",
- "size": 25702400,
- "sha256": "395ef1b12011e960900c4e8288c36eb1203e751989ee836436da23cb34204234",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.4.2/Pul-Oqimlari-0.4.2.exe",
+ "size": 25705984,
+ "sha256": "de53a003039bd2382a5a5cd8c973797a80acbd7b409a3b38ca9441cb6b4c8010",
  "notes": {
   "ru": [
    [
     "n",
-    "Ещё 8 банков",
-    "Анор банк, Асакабанк, Давр банк, Зираат банк, Туронбанк, Hayot Bank, KDB Bank, Tenge Bank. Всего 23."
-   ],
-   [
-    "n",
-    "Файлы .txt для 1С",
-    "Программа читает и их. Остаток на начало впишите сами: в файле его нет."
-   ],
-   [
-    "n",
-    "Валюта",
-    "Покупка и продажа валюты стоят отдельными строками."
+    "Выписка «История по счету»",
+    "Новый вид выписки Асакабанка и Asia Alliance Bank, файлы .xls и .xlsx."
    ],
    [
     "f",
-    "Выручка через Uzum",
-    "Попадает в «Тушум», а не в переводы со своего счёта."
-   ],
-   [
-    "f",
-    "Выписки Ориент Финанса",
-    "Открываются и те, где есть валютные счета."
+    "СМС-услуги банка",
+    "Попадают в комиссию банка."
    ]
   ],
   "uz": [
    [
     "n",
-    "Yana 8 ta bank",
-    "Anorbank, Asakabank, Davr bank, Hayot Bank, KDB Bank, Tenge Bank, Turonbank, Ziraat Bank. Jami 23 ta."
-   ],
-   [
-    "n",
-    "1C uchun .txt fayllar",
-    "Dastur ularni ham o‘qiydi. Oy boshiga qoldiqni o‘zingiz yozasiz: faylda u yo‘q."
-   ],
-   [
-    "n",
-    "Valyuta",
-    "Valyuta sotib olish va sotish alohida qatorda turadi."
+    "“История по счету” ko‘chirmasi",
+    "Asakabank va Asia Alliance Bank ko‘chirmasining yangi turi, .xls va .xlsx fayllar."
    ],
    [
     "f",
-    "Uzum orqali tushum",
-    "Endi o‘z hisobidan o‘tkazmaga emas, “Tushum”ga tushadi."
-   ],
-   [
-    "f",
-    "Orient Finans ko‘chirmalari",
-    "Valyuta hisoblari bor ko‘chirmalar ham ochiladi."
+    "Bankning SMS xizmati",
+    "Endi bank komissiyasiga tushadi."
    ]
   ],
   "kr": [
    [
     "n",
-    "Яна 8 та банк",
-    "Анор банк, Асакабанк, Давр банк, Зираат банк, Туронбанк, Hayot Bank, KDB Bank, Tenge Bank. Жами 23 та."
-   ],
-   [
-    "n",
-    "1С учун .txt файллар",
-    "Дастур уларни ҳам ўқийди. Ой бошига қолдиқни ўзингиз ёзасиз: файлда у йўқ."
-   ],
-   [
-    "n",
-    "Валюта",
-    "Валюта сотиб олиш ва сотиш алоҳида қаторда туради."
+    "«История по счету» кўчирмаси",
+    "Асакабанк ва Asia Alliance Bank кўчирмасининг янги тури, .xls ва .xlsx файллар."
    ],
    [
     "f",
-    "Uzum орқали тушум",
-    "Энди ўз ҳисобидан ўтказмага эмас, «Тушум»га тушади."
-   ],
-   [
-    "f",
-    "Ориент Финанс кўчирмалари",
-    "Валюта ҳисоблари бор кўчирмалар ҳам очилади."
+    "Банкнинг СМС хизмати",
+    "Энди банк комиссиясига тушади."
    ]
   ],
   "en": [
    [
     "n",
-    "8 more banks",
-    "Anorbank, Asakabank, Davr bank, Hayot Bank, KDB Bank, Tenge Bank, Turonbank, Ziraat Bank. 23 in total."
-   ],
-   [
-    "n",
-    ".txt files for 1C",
-    "The program reads them too. Enter the opening balance yourself: the file does not have it."
-   ],
-   [
-    "n",
-    "Currency",
-    "Buying and selling currency are shown in separate rows."
+    "“История по счету” statement",
+    "A new kind of statement from Asakabank and Asia Alliance Bank, .xls and .xlsx files."
    ],
    [
     "f",
-    "Sales through Uzum",
-    "They go to sales now, not to transfers from your own account."
-   ],
-   [
-    "f",
-    "Orient Finans statements",
-    "Statements with currency accounts open as well."
+    "Bank SMS service",
+    "Now goes to bank fees."
    ]
   ]
  }
