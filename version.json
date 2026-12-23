@@ -1,0 +1,97 @@
+{
+ "version": "0.4",
+ "date": "23.12.2026",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.4/Pul-Oqimlari-0.4.exe",
+ "size": 25613312,
+ "sha256": "6b118069e0ff71513461c1e1aeb4e39f078335b506d1cf38bccde1a65aabe38c",
+ "notes": {
+  "ru": [
+   [
+    "n",
+    "Капиталбанк и Ипак Йўли",
+    "Читаются выписки и реестры платежей. Банков теперь 15."
+   ],
+   [
+    "n",
+    "Обновления",
+    "Программа сама сообщает о новой версии и ставит её по кнопке."
+   ],
+   [
+    "n",
+    "Список изменений",
+    "Открывается после обновления, потом его можно найти в настройках."
+   ],
+   [
+    "f",
+    "Платежи через Uzum",
+    "Разные люди больше не попадают в одну строку."
+   ]
+  ],
+  "uz": [
+   [
+    "n",
+    "Kapitalbank va Ipak Yo‘li",
+    "Ko‘chirmalar va to‘lovlar reyestri o‘qiladi. Endi 15 ta bank bor."
+   ],
+   [
+    "n",
+    "Yangilanishlar",
+    "Dastur yangi versiya haqida o‘zi xabar beradi va tugma bosilganda o‘rnatadi."
+   ],
+   [
+    "n",
+    "O‘zgarishlar ro‘yxati",
+    "Yangilanishdan keyin ochiladi, keyin uni sozlamalardan topasiz."
+   ],
+   [
+    "f",
+    "Uzum orqali to‘lovlar",
+    "Turli odamlar endi bitta qatorga tushmaydi."
+   ]
+  ],
+  "kr": [
+   [
+    "n",
+    "Капиталбанк ва Ипак Йўли",
+    "Кўчирмалар ва тўловлар реестри ўқилади. Энди 15 та банк бор."
+   ],
+   [
+    "n",
+    "Янгиланишлар",
+    "Дастур янги версия ҳақида ўзи хабар беради ва тугма босилганда ўрнатади."
+   ],
+   [
+    "n",
+    "Ўзгаришлар рўйхати",
+    "Янгиланишдан кейин очилади, кейин уни созламалардан топасиз."
+   ],
+   [
+    "f",
+    "Uzum орқали тўловлар",
+    "Турли одамлар энди битта қаторга тушмайди."
+   ]
+  ],
+  "en": [
+   [
+    "n",
+    "Kapitalbank and Ipak Yo‘li",
+    "Statements and payment registers are supported. 15 banks in total."
+   ],
+   [
+    "n",
+    "Updates",
+    "The program tells you about a new version and installs it when you press the button."
+   ],
+   [
+    "n",
+    "List of changes",
+    "Opens after an update; later you can find it in the settings."
+   ],
+   [
+    "f",
+    "Payments through Uzum",
+    "Different people no longer end up in one line."
+   ]
+  ]
+ }
+}
