@@ -1,56 +1,76 @@
 {
- "version": "0.4.2",
- "date": "23.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.4.2/Pul-Oqimlari-0.4.2.exe",
- "size": 25705984,
- "sha256": "de53a003039bd2382a5a5cd8c973797a80acbd7b409a3b38ca9441cb6b4c8010",
+ "version": "0.4.3",
+ "date": "24.12.2026",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.4.3/Pul-Oqimlari-0.4.3.exe",
+ "size": 25714688,
+ "sha256": "16d84d402ae906bd5bfc1bb1d111a92c2523d00e45fb3e731be48a68aee518e2",
  "notes": {
   "ru": [
    [
     "n",
-    "Выписка «История по счету»",
-    "Новый вид выписки Асакабанка и Asia Alliance Bank, файлы .xls и .xlsx."
+    "Новая выписка Ипотека-банка",
+    "Читается файл, где в одной выписке много счетов."
+   ],
+   [
+    "n",
+    "Валютный кредит и удержания",
+    "Погашение кредита, проценты и удержания из зарплаты по MUNIS попадают в «Прочие расходы»."
    ],
    [
     "f",
-    "СМС-услуги банка",
-    "Попадают в комиссию банка."
+    "Проверка обновлений",
+    "Новая версия видна сразу после выхода."
    ]
   ],
   "uz": [
    [
     "n",
-    "“История по счету” ko‘chirmasi",
-    "Asakabank va Asia Alliance Bank ko‘chirmasining yangi turi, .xls va .xlsx fayllar."
+    "Ipoteka-bankning yangi ko‘chirmasi",
+    "Bitta ko‘chirmada ko‘p hisob bo‘lgan fayl ham o‘qiladi."
+   ],
+   [
+    "n",
+    "Valyuta krediti va ushlanmalar",
+    "Kredit to‘lovi, foizlar va MUNIS orqali ish haqidan ushlanmalar “Boshqa xarajatlar”ga tushadi."
    ],
    [
     "f",
-    "Bankning SMS xizmati",
-    "Endi bank komissiyasiga tushadi."
+    "Yangilanishni tekshirish",
+    "Yangi versiya chiqishi bilan ko‘rinadi."
    ]
   ],
   "kr": [
    [
     "n",
-    "«История по счету» кўчирмаси",
-    "Асакабанк ва Asia Alliance Bank кўчирмасининг янги тури, .xls ва .xlsx файллар."
+    "Ипотека-банкнинг янги кўчирмаси",
+    "Битта кўчирмада кўп ҳисоб бўлган файл ҳам ўқилади."
+   ],
+   [
+    "n",
+    "Валюта кредити ва ушланмалар",
+    "Кредит тўлови, фоизлар ва MUNIS орқали иш ҳақидан ушланмалар «Бошқа харажатлар»га тушади."
    ],
    [
     "f",
-    "Банкнинг СМС хизмати",
-    "Энди банк комиссиясига тушади."
+    "Янгиланишни текшириш",
+    "Янги версия чиқиши билан кўринади."
    ]
   ],
   "en": [
    [
     "n",
-    "“История по счету” statement",
-    "A new kind of statement from Asakabank and Asia Alliance Bank, .xls and .xlsx files."
+    "New Ipoteka Bank statement",
+    "Files with many accounts in one statement are supported."
+   ],
+   [
+    "n",
+    "Currency loan and deductions",
+    "Loan repayment, interest and salary deductions through MUNIS go to other expenses."
    ],
    [
     "f",
-    "Bank SMS service",
-    "Now goes to bank fees."
+    "Checking for updates",
+    "A new version is visible as soon as it is released."
    ]
   ]
  }
