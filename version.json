@@ -1,76 +1,76 @@
 {
- "version": "0.4.3",
- "date": "24.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.4.3/Pul-Oqimlari-0.4.3.exe",
- "size": 25714688,
- "sha256": "16d84d402ae906bd5bfc1bb1d111a92c2523d00e45fb3e731be48a68aee518e2",
+ "version": "0.5",
+ "date": "25.12.2026",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.5/Pul-Oqimlari-0.5.exe",
+ "size": 28647424,
+ "sha256": "2a3665868c88f461cc1ed8d04616f0af15342621722c9048258fea73cafd6dc6",
  "notes": {
   "ru": [
    [
     "n",
-    "Новая выписка Ипотека-банка",
-    "Читается файл, где в одной выписке много счетов."
+    "Займы",
+    "Доход по беспроцентным займам: карточка 6820 из 1С, расчёт по кварталам, Excel. Ставка обновляется с cbu.uz по кнопке."
    ],
    [
     "n",
-    "Валютный кредит и удержания",
-    "Погашение кредита, проценты и удержания из зарплаты по MUNIS попадают в «Прочие расходы»."
+    "ИНПС",
+    "Список сотрудников превращается в файл для отчёта ИНПС."
    ],
    [
-    "f",
-    "Проверка обновлений",
-    "Новая версия видна сразу после выхода."
+    "n",
+    "Начальный экран",
+    "На нём выбираете работу: выписка, займы или ИНПС. Ключевые слова теперь внутри «Пул оқимлари»."
    ]
   ],
   "uz": [
    [
     "n",
-    "Ipoteka-bankning yangi ko‘chirmasi",
-    "Bitta ko‘chirmada ko‘p hisob bo‘lgan fayl ham o‘qiladi."
+    "Qarzlar",
+    "Foizsiz qarzlar bo‘yicha daromad: 1C dan 6820 kartochkasi, choraklar bo‘yicha hisob, Excel. Stavka tugma bilan cbu.uz dan yangilanadi."
    ],
    [
     "n",
-    "Valyuta krediti va ushlanmalar",
-    "Kredit to‘lovi, foizlar va MUNIS orqali ish haqidan ushlanmalar “Boshqa xarajatlar”ga tushadi."
+    "SHJBPH",
+    "Xodimlar ro‘yxati SHJBPH hisoboti fayliga aylanadi."
    ],
    [
-    "f",
-    "Yangilanishni tekshirish",
-    "Yangi versiya chiqishi bilan ko‘rinadi."
+    "n",
+    "Bosh sahifa",
+    "Unda ishni tanlaysiz: ko‘chirma, qarzlar yoki SHJBPH. Kalit so‘zlar endi “Пул оқимлари” ichida."
    ]
   ],
   "kr": [
    [
     "n",
-    "Ипотека-банкнинг янги кўчирмаси",
-    "Битта кўчирмада кўп ҳисоб бўлган файл ҳам ўқилади."
+    "Қарзлар",
+    "Фоизсиз қарзлар бўйича даромад: 1C дан 6820 карточкаси, чораклар бўйича ҳисоб, Excel. Ставка тугма билан cbu.uz дан янгиланади."
    ],
    [
     "n",
-    "Валюта кредити ва ушланмалар",
-    "Кредит тўлови, фоизлар ва MUNIS орқали иш ҳақидан ушланмалар «Бошқа харажатлар»га тушади."
+    "ШЖБПҲ",
+    "Ходимлар рўйхати ШЖБПҲ ҳисоботи файлига айланади."
    ],
    [
-    "f",
-    "Янгиланишни текшириш",
-    "Янги версия чиқиши билан кўринади."
+    "n",
+    "Бош саҳифа",
+    "Унда ишни танлайсиз: кўчирма, қарзлар ёки ШЖБПҲ. Калит сўзлар энди «Пул оқимлари» ичида."
    ]
   ],
   "en": [
    [
     "n",
-    "New Ipoteka Bank statement",
-    "Files with many accounts in one statement are supported."
+    "Loans",
+    "Income on interest-free loans: account 6820 card from 1C, quarterly calculation, Excel. The rate is updated from cbu.uz with a button."
    ],
    [
     "n",
-    "Currency loan and deductions",
-    "Loan repayment, interest and salary deductions through MUNIS go to other expenses."
+    "INPS",
+    "A list of employees becomes a file for the INPS report."
    ],
    [
-    "f",
-    "Checking for updates",
-    "A new version is visible as soon as it is released."
+    "n",
+    "Start screen",
+    "Choose the job there: statement, loans or INPS. Keywords are now inside “Пул оқимлари”."
    ]
   ]
  }
