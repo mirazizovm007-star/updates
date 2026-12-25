@@ -1,176 +1,136 @@
 {
- "version": "0.6.2",
+ "version": "0.6.4",
  "date": "25.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.6.2/Pul-Oqimlari-0.6.2.exe",
- "size": 28432384,
- "sha256": "550aa6dc768632dd88f5fba0250c0f135aa54cc7040ef2e6cb3943c68a2f89e3",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.6.4/Pul-Oqimlari-0.6.4.exe",
+ "size": 31068672,
+ "sha256": "0b00d18bf7ce46c97d5a2f89a43cb273e814cc45254425b743d09dc5d8c99795",
  "notes": {
   "ru": [
    [
-    "n",
-    "Займы: карточка с долгом на начало",
-    "Карточка 6820, где уже есть остаток, теперь загружается. Программа спросит, кто и когда дал этот займ. Если займы прошлого года уже в программе и сумма совпала, спрашивать не будет."
-   ],
-   [
-    "n",
-    "Боковое меню",
-    "Разделы теперь слева. Кнопка вверху сворачивает меню до значков, в отчёте оно свёрнуто сразу."
-   ],
-   [
-    "n",
-    "Новое оформление",
-    "У каждого раздела свой цвет, на главной плитки, все значки в одном стиле."
-   ],
-   [
-    "n",
-    "Новый логотип",
-    "Лист отчёта с галочкой: суммы сошлись, отчёт готов. Если на рабочем столе остался старый значок, перезагрузите компьютер."
-   ],
-   [
-    "n",
-    "Файл открывается сам",
-    "Перетащите файл на главный экран: выписка, карточка 6820 или список сотрудников попадут в свой раздел."
-   ],
-   [
-    "n",
-    "Одна общая копия",
-    "Настройки, правила, названия фирм и займы сохраняются одним файлом: «Настройки», «Сохранить копию»."
-   ],
-   [
-    "n",
-    "ИНПС: очистить список",
-    "Кнопка убирает всех сотрудников с экрана. Очистку и удаление строки можно отменить."
-   ],
-   [
     "f",
-    "График займов",
-    "Больше не чёрный: фон и цвета берутся из выбранной темы."
+    "Ровные края без лесенок",
+    "Значки, логотип и стрелки с суммами рисуются гладко и на обычном мониторе."
+   ],
+   [
+    "n",
+    "Настройки",
+    "Собраны в две колонки, всё видно сразу."
+   ],
+   [
+    "n",
+    "Помощь",
+    "Как скачать 4-илова с my.soliq.uz для отчёта ИНПС, со снимками."
+   ],
+   [
+    "n",
+    "ИНПС: форма 4-илова",
+    "Файл .xltx из расчёта НДФЛ и соцналога превращается в отчёт ИНПС. Берётся доход за месяц, сотрудники без дохода не попадают."
+   ],
+   [
+    "n",
+    "Инструкция для ИНПС",
+    "Кнопка «?», «ИНПС»: где взять файл в 1С, со снимками."
+   ],
+   [
+    "n",
+    "Отчёт: кнопка «Очистить список»",
+    "Закрывает все выписки сразу, их можно вернуть. У языков отчёта появились флаги."
    ]
   ],
   "uz": [
    [
-    "n",
-    "Qarzlar: davr boshida qarz bor kartochka",
-    "6820 kartochkasida davr boshiga qoldiq bo‘lsa ham, endi yuklanadi. Dastur bu qarzni kim va qachon berganini so‘raydi. O‘tgan yil qarzlari dasturda bo‘lsa va summa mos kelsa, so‘ramaydi."
-   ],
-   [
-    "n",
-    "Yon menyu",
-    "Bo‘limlar endi chapda. Yuqoridagi tugma menyuni belgilargacha yig‘adi, hisobotda u darhol yig‘ilgan bo‘ladi."
-   ],
-   [
-    "n",
-    "Yangi ko‘rinish",
-    "Har bir bo‘limning o‘z rangi bor, bosh sahifada plitkalar, barcha belgilar bir uslubda."
-   ],
-   [
-    "n",
-    "Yangi logotip",
-    "Belgi qo‘yilgan hisobot varag‘i: summalar mos, hisobot tayyor. Ish stolida eski belgi qolgan bo‘lsa, kompyuterni qayta yoqing."
-   ],
-   [
-    "n",
-    "Fayl o‘zi ochiladi",
-    "Faylni bosh sahifaga tashlang: ko‘chirma, 6820 kartochkasi yoki xodimlar ro‘yxati o‘z bo‘limiga tushadi."
-   ],
-   [
-    "n",
-    "Bitta umumiy nusxa",
-    "Sozlamalar, qoidalar, firma nomlari va qarzlar bitta faylda saqlanadi: “Sozlamalar”, “Nusxani saqlash”."
-   ],
-   [
-    "n",
-    "SHJBPH: ro‘yxatni tozalash",
-    "Tugma barcha xodimlarni ekrandan olib tashlaydi. Tozalash va qator o‘chirishni bekor qilish mumkin."
-   ],
-   [
     "f",
-    "Qarzlar grafigi",
-    "Endi qora emas: fon va ranglar tanlangan mavzudan olinadi."
+    "Tekis qirralar",
+    "Belgilar, logotip va summali strelkalar oddiy monitorda ham silliq chiziladi."
+   ],
+   [
+    "n",
+    "Sozlamalar",
+    "Ikki ustunga yig‘ildi, hammasi birdan ko‘rinadi."
+   ],
+   [
+    "n",
+    "Yordam",
+    "INPS hisoboti uchun my.soliq.uz dan 4-ilovani qanday yuklab olish, rasmlar bilan."
+   ],
+   [
+    "n",
+    "INPS: 4-ilova shakli",
+    "JSHDS va ijtimoiy soliq hisob-kitobidagi .xltx fayli INPS hisobotiga aylanadi. Shu oy daromadi olinadi, daromadi yo‘q xodimlar kirmaydi."
+   ],
+   [
+    "n",
+    "INPS uchun qo‘llanma",
+    "«?» tugmasi, «INPS»: faylni 1C dan qanday olish, rasmlar bilan."
+   ],
+   [
+    "n",
+    "Hisobot: «Ro‘yxatni tozalash» tugmasi",
+    "Hamma ko‘chirmalarni birdaniga yopadi, ularni qaytarish mumkin. Hisobot tillarida bayroqlar paydo bo‘ldi."
    ]
   ],
   "kr": [
    [
-    "n",
-    "Қарзлар: давр бошида қарз бор карточка",
-    "6820 карточкасида давр бошига қолдиқ бўлса ҳам, энди юкланади. Дастур бу қарзни ким ва қачон берганини сўрайди. Ўтган йил қарзлари дастурда бўлса ва сумма мос келса, сўрамайди."
-   ],
-   [
-    "n",
-    "Ён меню",
-    "Бўлимлар энди чапда. Юқоридаги тугма менюни белгиларгача йиғади, ҳисоботда у дарҳол йиғилган бўлади."
-   ],
-   [
-    "n",
-    "Янги кўриниш",
-    "Ҳар бир бўлимнинг ўз ранги бор, бош саҳифада плиткалар, барча белгилар бир услубда."
-   ],
-   [
-    "n",
-    "Янги логотип",
-    "Белги қўйилган ҳисобот варағи: суммалар мос, ҳисобот тайёр. Иш столида эски белги қолган бўлса, компьютерни қайта ёқинг."
-   ],
-   [
-    "n",
-    "Файл ўзи очилади",
-    "Файлни бош саҳифага ташланг: кўчирма, 6820 карточкаси ёки ходимлар рўйхати ўз бўлимига тушади."
-   ],
-   [
-    "n",
-    "Битта умумий нусха",
-    "Созламалар, қоидалар, фирма номлари ва қарзлар битта файлда сақланади: «Созламалар», «Нусхани сақлаш»."
-   ],
-   [
-    "n",
-    "ШЖБПҲ: рўйхатни тозалаш",
-    "Тугма барча ходимларни экрандан олиб ташлайди. Тозалаш ва қатор ўчиришни бекор қилиш мумкин."
-   ],
-   [
     "f",
-    "Қарзлар графиги",
-    "Энди қора эмас: фон ва ранглар танланган мавзудан олинади."
+    "Текис қирралар",
+    "Белгилар, логотип ва суммали стрелкалар оддий мониторда ҳам силлиқ чизилади."
+   ],
+   [
+    "n",
+    "Созламалар",
+    "Икки устунга йиғилди, ҳаммаси бирдан кўринади."
+   ],
+   [
+    "n",
+    "Ёрдам",
+    "ИНПС ҳисоботи учун my.soliq.uz дан 4-иловани қандай юклаб олиш, расмлар билан."
+   ],
+   [
+    "n",
+    "ИНПС: 4-илова шакли",
+    "ЖШДС ва ижтимоий солиқ ҳисоб-китобидаги .xltx файли ИНПС ҳисоботига айланади. Шу ой даромади олинади, даромади йўқ ходимлар кирмайди."
+   ],
+   [
+    "n",
+    "ИНПС учун қўлланма",
+    "«?» тугмаси, «ИНПС»: файлни 1C дан қандай олиш, расмлар билан."
+   ],
+   [
+    "n",
+    "Ҳисобот: «Рўйхатни тозалаш» тугмаси",
+    "Ҳамма кўчирмаларни бирданига ёпади, уларни қайтариш мумкин. Ҳисобот тилларида байроқлар пайдо бўлди."
    ]
   ],
   "en": [
    [
-    "n",
-    "Loans: card with an opening debt",
-    "An account 6820 card with an opening balance can now be loaded. The program asks who gave the loan and when. If last year’s loans are already in the program and the amount matches, it does not ask."
-   ],
-   [
-    "n",
-    "Side menu",
-    "Sections are now on the left. The button at the top collapses the menu to icons; in the report it starts collapsed."
-   ],
-   [
-    "n",
-    "New look",
-    "Each section has its own colour, the start screen has tiles, and all icons share one style."
-   ],
-   [
-    "n",
-    "New logo",
-    "A report page with a tick: the amounts match and the report is ready. If the old icon stays on the desktop, restart the computer."
-   ],
-   [
-    "n",
-    "Files open by themselves",
-    "Drop a file on the start screen: a statement, an account 6820 card or a list of employees goes to its section."
-   ],
-   [
-    "n",
-    "One backup for everything",
-    "Settings, rules, company names and loans are saved in one file: “Settings”, “Save a copy”."
-   ],
-   [
-    "n",
-    "INPS: clear list",
-    "The button removes all employees from the screen. Clearing and row deletion can be undone."
-   ],
-   [
     "f",
-    "Loan chart",
-    "No longer black: background and colours follow the chosen theme."
+    "Smooth edges",
+    "Icons, the logo and the amount arrows are drawn smoothly on an ordinary monitor too."
+   ],
+   [
+    "n",
+    "Settings",
+    "Arranged in two columns, everything is visible at once."
+   ],
+   [
+    "n",
+    "Help",
+    "How to download Annex 4 from my.soliq.uz for the INPS report, with pictures."
+   ],
+   [
+    "n",
+    "INPS: Annex 4 form",
+    "The .xltx file from the income and social tax return becomes an INPS report. Income for the month is taken; employees without income are left out."
+   ],
+   [
+    "n",
+    "Guide for INPS",
+    "The “?” button, “INPS”: where to get the file in 1C, with pictures."
+   ],
+   [
+    "n",
+    "Report: “Clear list” button",
+    "Closes all statements at once, and you can bring them back. Report languages now have flags."
    ]
   ]
  }
