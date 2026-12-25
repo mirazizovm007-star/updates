@@ -1,11 +1,16 @@
 {
- "version": "0.6.1",
+ "version": "0.6.2",
  "date": "25.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.6.1/Pul-Oqimlari-0.6.1.exe",
- "size": 28410880,
- "sha256": "0a1b6a55228a6adc101328d2d4a04e30a986d517756413f0f98ba8630b5aab9f",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.6.2/Pul-Oqimlari-0.6.2.exe",
+ "size": 28432384,
+ "sha256": "550aa6dc768632dd88f5fba0250c0f135aa54cc7040ef2e6cb3943c68a2f89e3",
  "notes": {
   "ru": [
+   [
+    "n",
+    "Займы: карточка с долгом на начало",
+    "Карточка 6820, где уже есть остаток, теперь загружается. Программа спросит, кто и когда дал этот займ. Если займы прошлого года уже в программе и сумма совпала, спрашивать не будет."
+   ],
    [
     "n",
     "Боковое меню",
@@ -45,6 +50,11 @@
   "uz": [
    [
     "n",
+    "Qarzlar: davr boshida qarz bor kartochka",
+    "6820 kartochkasida davr boshiga qoldiq bo‘lsa ham, endi yuklanadi. Dastur bu qarzni kim va qachon berganini so‘raydi. O‘tgan yil qarzlari dasturda bo‘lsa va summa mos kelsa, so‘ramaydi."
+   ],
+   [
+    "n",
     "Yon menyu",
     "Bo‘limlar endi chapda. Yuqoridagi tugma menyuni belgilargacha yig‘adi, hisobotda u darhol yig‘ilgan bo‘ladi."
    ],
@@ -82,6 +92,11 @@
   "kr": [
    [
     "n",
+    "Қарзлар: давр бошида қарз бор карточка",
+    "6820 карточкасида давр бошига қолдиқ бўлса ҳам, энди юкланади. Дастур бу қарзни ким ва қачон берганини сўрайди. Ўтган йил қарзлари дастурда бўлса ва сумма мос келса, сўрамайди."
+   ],
+   [
+    "n",
     "Ён меню",
     "Бўлимлар энди чапда. Юқоридаги тугма менюни белгиларгача йиғади, ҳисоботда у дарҳол йиғилган бўлади."
    ],
@@ -117,6 +132,11 @@
    ]
   ],
   "en": [
+   [
+    "n",
+    "Loans: card with an opening debt",
+    "An account 6820 card with an opening balance can now be loaded. The program asks who gave the loan and when. If last year’s loans are already in the program and the amount matches, it does not ask."
+   ],
    [
     "n",
     "Side menu",
