@@ -1,76 +1,156 @@
 {
- "version": "0.5",
+ "version": "0.6.1",
  "date": "25.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.5/Pul-Oqimlari-0.5.exe",
- "size": 28647424,
- "sha256": "2a3665868c88f461cc1ed8d04616f0af15342621722c9048258fea73cafd6dc6",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.6.1/Pul-Oqimlari-0.6.1.exe",
+ "size": 28410880,
+ "sha256": "0a1b6a55228a6adc101328d2d4a04e30a986d517756413f0f98ba8630b5aab9f",
  "notes": {
   "ru": [
    [
     "n",
-    "Займы",
-    "Доход по беспроцентным займам: карточка 6820 из 1С, расчёт по кварталам, Excel. Ставка обновляется с cbu.uz по кнопке."
+    "Боковое меню",
+    "Разделы теперь слева. Кнопка вверху сворачивает меню до значков, в отчёте оно свёрнуто сразу."
    ],
    [
     "n",
-    "ИНПС",
-    "Список сотрудников превращается в файл для отчёта ИНПС."
+    "Новое оформление",
+    "У каждого раздела свой цвет, на главной плитки, все значки в одном стиле."
    ],
    [
     "n",
-    "Начальный экран",
-    "На нём выбираете работу: выписка, займы или ИНПС. Ключевые слова теперь внутри «Пул оқимлари»."
+    "Новый логотип",
+    "Лист отчёта с галочкой: суммы сошлись, отчёт готов. Если на рабочем столе остался старый значок, перезагрузите компьютер."
+   ],
+   [
+    "n",
+    "Файл открывается сам",
+    "Перетащите файл на главный экран: выписка, карточка 6820 или список сотрудников попадут в свой раздел."
+   ],
+   [
+    "n",
+    "Одна общая копия",
+    "Настройки, правила, названия фирм и займы сохраняются одним файлом: «Настройки», «Сохранить копию»."
+   ],
+   [
+    "n",
+    "ИНПС: очистить список",
+    "Кнопка убирает всех сотрудников с экрана. Очистку и удаление строки можно отменить."
+   ],
+   [
+    "f",
+    "График займов",
+    "Больше не чёрный: фон и цвета берутся из выбранной темы."
    ]
   ],
   "uz": [
    [
     "n",
-    "Qarzlar",
-    "Foizsiz qarzlar bo‘yicha daromad: 1C dan 6820 kartochkasi, choraklar bo‘yicha hisob, Excel. Stavka tugma bilan cbu.uz dan yangilanadi."
+    "Yon menyu",
+    "Bo‘limlar endi chapda. Yuqoridagi tugma menyuni belgilargacha yig‘adi, hisobotda u darhol yig‘ilgan bo‘ladi."
    ],
    [
     "n",
-    "SHJBPH",
-    "Xodimlar ro‘yxati SHJBPH hisoboti fayliga aylanadi."
+    "Yangi ko‘rinish",
+    "Har bir bo‘limning o‘z rangi bor, bosh sahifada plitkalar, barcha belgilar bir uslubda."
    ],
    [
     "n",
-    "Bosh sahifa",
-    "Unda ishni tanlaysiz: ko‘chirma, qarzlar yoki SHJBPH. Kalit so‘zlar endi “Пул оқимлари” ichida."
+    "Yangi logotip",
+    "Belgi qo‘yilgan hisobot varag‘i: summalar mos, hisobot tayyor. Ish stolida eski belgi qolgan bo‘lsa, kompyuterni qayta yoqing."
+   ],
+   [
+    "n",
+    "Fayl o‘zi ochiladi",
+    "Faylni bosh sahifaga tashlang: ko‘chirma, 6820 kartochkasi yoki xodimlar ro‘yxati o‘z bo‘limiga tushadi."
+   ],
+   [
+    "n",
+    "Bitta umumiy nusxa",
+    "Sozlamalar, qoidalar, firma nomlari va qarzlar bitta faylda saqlanadi: “Sozlamalar”, “Nusxani saqlash”."
+   ],
+   [
+    "n",
+    "SHJBPH: ro‘yxatni tozalash",
+    "Tugma barcha xodimlarni ekrandan olib tashlaydi. Tozalash va qator o‘chirishni bekor qilish mumkin."
+   ],
+   [
+    "f",
+    "Qarzlar grafigi",
+    "Endi qora emas: fon va ranglar tanlangan mavzudan olinadi."
    ]
   ],
   "kr": [
    [
     "n",
-    "Қарзлар",
-    "Фоизсиз қарзлар бўйича даромад: 1C дан 6820 карточкаси, чораклар бўйича ҳисоб, Excel. Ставка тугма билан cbu.uz дан янгиланади."
+    "Ён меню",
+    "Бўлимлар энди чапда. Юқоридаги тугма менюни белгиларгача йиғади, ҳисоботда у дарҳол йиғилган бўлади."
    ],
    [
     "n",
-    "ШЖБПҲ",
-    "Ходимлар рўйхати ШЖБПҲ ҳисоботи файлига айланади."
+    "Янги кўриниш",
+    "Ҳар бир бўлимнинг ўз ранги бор, бош саҳифада плиткалар, барча белгилар бир услубда."
    ],
    [
     "n",
-    "Бош саҳифа",
-    "Унда ишни танлайсиз: кўчирма, қарзлар ёки ШЖБПҲ. Калит сўзлар энди «Пул оқимлари» ичида."
+    "Янги логотип",
+    "Белги қўйилган ҳисобот варағи: суммалар мос, ҳисобот тайёр. Иш столида эски белги қолган бўлса, компьютерни қайта ёқинг."
+   ],
+   [
+    "n",
+    "Файл ўзи очилади",
+    "Файлни бош саҳифага ташланг: кўчирма, 6820 карточкаси ёки ходимлар рўйхати ўз бўлимига тушади."
+   ],
+   [
+    "n",
+    "Битта умумий нусха",
+    "Созламалар, қоидалар, фирма номлари ва қарзлар битта файлда сақланади: «Созламалар», «Нусхани сақлаш»."
+   ],
+   [
+    "n",
+    "ШЖБПҲ: рўйхатни тозалаш",
+    "Тугма барча ходимларни экрандан олиб ташлайди. Тозалаш ва қатор ўчиришни бекор қилиш мумкин."
+   ],
+   [
+    "f",
+    "Қарзлар графиги",
+    "Энди қора эмас: фон ва ранглар танланган мавзудан олинади."
    ]
   ],
   "en": [
    [
     "n",
-    "Loans",
-    "Income on interest-free loans: account 6820 card from 1C, quarterly calculation, Excel. The rate is updated from cbu.uz with a button."
+    "Side menu",
+    "Sections are now on the left. The button at the top collapses the menu to icons; in the report it starts collapsed."
    ],
    [
     "n",
-    "INPS",
-    "A list of employees becomes a file for the INPS report."
+    "New look",
+    "Each section has its own colour, the start screen has tiles, and all icons share one style."
    ],
    [
     "n",
-    "Start screen",
-    "Choose the job there: statement, loans or INPS. Keywords are now inside “Пул оқимлари”."
+    "New logo",
+    "A report page with a tick: the amounts match and the report is ready. If the old icon stays on the desktop, restart the computer."
+   ],
+   [
+    "n",
+    "Files open by themselves",
+    "Drop a file on the start screen: a statement, an account 6820 card or a list of employees goes to its section."
+   ],
+   [
+    "n",
+    "One backup for everything",
+    "Settings, rules, company names and loans are saved in one file: “Settings”, “Save a copy”."
+   ],
+   [
+    "n",
+    "INPS: clear list",
+    "The button removes all employees from the screen. Clearing and row deletion can be undone."
+   ],
+   [
+    "f",
+    "Loan chart",
+    "No longer black: background and colours follow the chosen theme."
    ]
   ]
  }
