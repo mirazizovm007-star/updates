@@ -1,136 +1,356 @@
 {
- "version": "0.6.4",
- "date": "25.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.6.4/Pul-Oqimlari-0.6.4.exe",
- "size": 31068672,
- "sha256": "0b00d18bf7ce46c97d5a2f89a43cb273e814cc45254425b743d09dc5d8c99795",
+ "version": "0.7.1",
+ "date": "28.12.2026",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.7.1/Pul-Oqimlari-0.7.1.exe",
+ "size": 31212032,
+ "sha256": "801260ddbbf8859084329362303487c661b93ad9f2eac68e1b793bc0aafbd2ed",
  "notes": {
   "ru": [
    [
+    "n",
+    "Займы: выбор договора",
+    "Для долга на начало карточки договор выбирается отдельно от займодавца. Если нужного нет в списке, впишите его."
+   ],
+   [
+    "n",
+    "Займы: можно указать любую дату",
+    "Для долга на начало карточки 1С теперь подходит и 01.01.2026, и любая другая дата. Расчёт работает до 2099 года."
+   ],
+   [
+    "n",
+    "Займы: «Очистить список» наверху",
+    "Кнопка стоит рядом с выбором фирмы."
+   ],
+   [
+    "n",
+    "Программа работает быстрее",
+    "Большой список займов и отчёт с десятками строк открываются заметно быстрее."
+   ],
+   [
     "f",
-    "Ровные края без лесенок",
-    "Значки, логотип и стрелки с суммами рисуются гладко и на обычном мониторе."
+    "«Вернуть» не стирает новые правки",
+    "Раньше отмена удаления могла убрать займ или фирму, которые вы изменили сразу после него."
+   ],
+   [
+    "f",
+    "Уведомление не закрывает строку «Всего»",
+    "Название фирмы в списке займов тоже видно полнее."
+   ],
+   [
+    "f",
+    "Несколько файлов сразу",
+    "В «Займы» и «ИНПС» загружается один файл, об остальных программа теперь скажет."
    ],
    [
     "n",
-    "Настройки",
-    "Собраны в две колонки, всё видно сразу."
+    "Займы: каждая ставка отдельной строкой",
+    "Если у займа две ставки ЦБ, видны сумма, остаток и доход по каждой. Менять их можно отдельно, в Excel они тоже разделены."
    ],
    [
     "n",
-    "Помощь",
-    "Как скачать 4-илова с my.soliq.uz для отчёта ИНПС, со снимками."
+    "Займы: кнопка «Очистить список»",
+    "Удаляет все займы выбранной фирмы. Программа сначала спросит, потом список можно вернуть."
+   ],
+   [
+    "n",
+    "Займы: возврат ставки ЦБ",
+    "Кнопка теперь справа от процента."
+   ],
+   [
+    "f",
+    "ИНПС: доход не за труд",
+    "Если с части дохода есть НДФЛ, но нет ИНПС, доход берётся по колонке «ИНПС» из 1С, а строка отмечается для проверки."
+   ],
+   [
+    "f",
+    "ИНПС: взнос только с облагаемого дохода",
+    "Необлагаемая сумма вычитается сама: в файле 1С по колонке «НДФЛ», в форме 4-илова по графам льгот."
+   ],
+   [
+    "f",
+    "ИНПС: нерезиденты",
+    "В отчёт больше не входят, их можно включить галочкой."
    ],
    [
     "n",
     "ИНПС: форма 4-илова",
-    "Файл .xltx из расчёта НДФЛ и соцналога превращается в отчёт ИНПС. Берётся доход за месяц, сотрудники без дохода не попадают."
+    "ФИО берутся из базы налоговой, видны её замечания, НДФЛ сверяется с доходом."
    ],
    [
     "n",
-    "Инструкция для ИНПС",
-    "Кнопка «?», «ИНПС»: где взять файл в 1С, со снимками."
+    "Займы: ставку можно менять в списке",
+    "Нажмите на процент и впишите свой, доход пересчитается сразу. Изменённая ставка выделена и отмечена в Excel, ставку ЦБ можно вернуть одной кнопкой."
    ],
    [
     "n",
-    "Отчёт: кнопка «Очистить список»",
-    "Закрывает все выписки сразу, их можно вернуть. У языков отчёта появились флаги."
+    "Значки у всех кнопок",
+    "Во всех разделах и в установщике, в одном стиле."
+   ],
+   [
+    "n",
+    "Уведомления исчезают сами",
+    "Через 10 секунд, а если есть кнопка «Вернуть» или «Открыть», через 15. Наведите мышь, и отсчёт остановится. Ошибки остаются, пока их не закроют."
    ]
   ],
   "uz": [
    [
+    "n",
+    "Qarzlar: shartnomani tanlash",
+    "Kartochka boshidagi qarz uchun shartnoma qarz beruvchidan alohida tanlanadi. Kerakligi ro‘yxatda bo‘lmasa, uni yozing."
+   ],
+   [
+    "n",
+    "Qarzlar: istalgan sanani ko‘rsatish mumkin",
+    "1C kartochkasi boshidagi qarz uchun endi 01.01.2026 ham, boshqa sana ham to‘g‘ri keladi. Hisob 2099-yilgacha ishlaydi."
+   ],
+   [
+    "n",
+    "Qarzlar: “Ro‘yxatni tozalash” yuqorida",
+    "Tugma firma tanlash joyining yonida."
+   ],
+   [
+    "n",
+    "Dastur tezroq ishlaydi",
+    "Katta qarzlar ro‘yxati va o‘nlab qatorli hisobot ancha tez ochiladi."
+   ],
+   [
     "f",
-    "Tekis qirralar",
-    "Belgilar, logotip va summali strelkalar oddiy monitorda ham silliq chiziladi."
+    "“Qaytarish” yangi o‘zgarishlarni o‘chirmaydi",
+    "Ilgari o‘chirishni bekor qilish undan keyin o‘zgartirilgan qarz yoki firmani yo‘qotishi mumkin edi."
+   ],
+   [
+    "f",
+    "Xabar “Jami” qatorini to‘smaydi",
+    "Qarzlar bo‘limida firma nomi ham to‘liqroq ko‘rinadi."
+   ],
+   [
+    "f",
+    "Birdaniga bir nechta fayl",
+    "“Qarzlar” va “INPS”ga bitta fayl yuklanadi, qolganlari haqida dastur endi aytadi."
    ],
    [
     "n",
-    "Sozlamalar",
-    "Ikki ustunga yig‘ildi, hammasi birdan ko‘rinadi."
+    "Qarzlar: har bir stavka alohida qatorda",
+    "Qarzda ikkita MB stavkasi bo‘lsa, har biri bo‘yicha summa, qoldiq va daromad ko‘rinadi. Ularni alohida o‘zgartirish mumkin, Excelda ham ajratilgan."
    ],
    [
     "n",
-    "Yordam",
-    "INPS hisoboti uchun my.soliq.uz dan 4-ilovani qanday yuklab olish, rasmlar bilan."
+    "Qarzlar: “Ro‘yxatni tozalash” tugmasi",
+    "Tanlangan firmaning barcha qarzlarini o‘chiradi. Dastur avval so‘raydi, keyin ro‘yxatni qaytarish mumkin."
+   ],
+   [
+    "n",
+    "Qarzlar: MB stavkasini qaytarish",
+    "Tugma endi foizning o‘ng tomonida."
+   ],
+   [
+    "f",
+    "INPS: mehnat haqi bo‘lmagan daromad",
+    "Daromadning bir qismidan JSHDS bor, INPS esa yo‘q bo‘lsa, daromad 1C dagi “INPS” ustuni bo‘yicha olinadi, qator tekshirish uchun belgilanadi."
+   ],
+   [
+    "f",
+    "INPS: badal faqat soliqqa tortiladigan daromaddan",
+    "Soliqqa tortilmaydigan summa o‘zi ayiriladi: 1C faylida “НДФЛ” ustuni bo‘yicha, 4-ilova shaklida imtiyoz ustunlari bo‘yicha."
+   ],
+   [
+    "f",
+    "INPS: norezidentlar",
+    "Hisobotga endi kirmaydi, ularni belgi qo‘yib qo‘shish mumkin."
    ],
    [
     "n",
     "INPS: 4-ilova shakli",
-    "JSHDS va ijtimoiy soliq hisob-kitobidagi .xltx fayli INPS hisobotiga aylanadi. Shu oy daromadi olinadi, daromadi yo‘q xodimlar kirmaydi."
+    "F.I.O. soliq bazasidan olinadi, soliq izohlari ko‘rinadi, JSHDS daromad bilan solishtiriladi."
    ],
    [
     "n",
-    "INPS uchun qo‘llanma",
-    "«?» tugmasi, «INPS»: faylni 1C dan qanday olish, rasmlar bilan."
+    "Qarzlar: stavkani ro‘yxatda o‘zgartirish mumkin",
+    "Foizni bosing va o‘zingiznikini yozing, daromad darhol qayta hisoblanadi. O‘zgartirilgan stavka ajratib ko‘rsatiladi va Excelda belgilanadi, MB stavkasini bitta tugma bilan qaytarish mumkin."
    ],
    [
     "n",
-    "Hisobot: «Ro‘yxatni tozalash» tugmasi",
-    "Hamma ko‘chirmalarni birdaniga yopadi, ularni qaytarish mumkin. Hisobot tillarida bayroqlar paydo bo‘ldi."
+    "Barcha tugmalarda belgilar",
+    "Hamma bo‘limlarda va o‘rnatuvchida, bir uslubda."
+   ],
+   [
+    "n",
+    "Bildirishnomalar o‘zi yo‘qoladi",
+    "10 soniyadan keyin, “Qaytarish” yoki “Ochish” tugmasi bo‘lsa, 15 soniyadan keyin. Sichqonchani ustiga olib borsangiz, vaqt to‘xtaydi. Xatolar yopilmaguncha turadi."
    ]
   ],
   "kr": [
    [
+    "n",
+    "Қарзлар: шартномани танлаш",
+    "Карточка бошидаги қарз учун шартнома қарз берувчидан алоҳида танланади. Кераклиги рўйхатда бўлмаса, уни ёзинг."
+   ],
+   [
+    "n",
+    "Қарзлар: исталган санани кўрсатиш мумкин",
+    "1С карточкаси бошидаги қарз учун энди 01.01.2026 ҳам, бошқа сана ҳам тўғри келади. Ҳисоб 2099 йилгача ишлайди."
+   ],
+   [
+    "n",
+    "Қарзлар: «Рўйхатни тозалаш» юқорида",
+    "Тугма фирма танлаш жойининг ёнида."
+   ],
+   [
+    "n",
+    "Дастур тезроқ ишлайди",
+    "Катта қарзлар рўйхати ва ўнлаб қаторли ҳисобот анча тез очилади."
+   ],
+   [
     "f",
-    "Текис қирралар",
-    "Белгилар, логотип ва суммали стрелкалар оддий мониторда ҳам силлиқ чизилади."
+    "«Қайтариш» янги ўзгаришларни ўчирмайди",
+    "Илгари ўчиришни бекор қилиш ундан кейин ўзгартирилган қарз ёки фирмани йўқотиши мумкин эди."
+   ],
+   [
+    "f",
+    "Хабар «Жами» қаторини тўсмайди",
+    "Қарзлар бўлимида фирма номи ҳам тўлиқроқ кўринади."
+   ],
+   [
+    "f",
+    "Бирданига бир нечта файл",
+    "«Қарзлар» ва «ИНПС»га битта файл юкланади, қолганлари ҳақида дастур энди айтади."
    ],
    [
     "n",
-    "Созламалар",
-    "Икки устунга йиғилди, ҳаммаси бирдан кўринади."
+    "Қарзлар: ҳар бир ставка алоҳида қаторда",
+    "Қарзда иккита МБ ставкаси бўлса, ҳар бири бўйича сумма, қолдиқ ва даромад кўринади. Уларни алоҳида ўзгартириш мумкин, Excelда ҳам ажратилган."
    ],
    [
     "n",
-    "Ёрдам",
-    "ИНПС ҳисоботи учун my.soliq.uz дан 4-иловани қандай юклаб олиш, расмлар билан."
+    "Қарзлар: «Рўйхатни тозалаш» тугмаси",
+    "Танланган фирманинг барча қарзларини ўчиради. Дастур аввал сўрайди, кейин рўйхатни қайтариш мумкин."
+   ],
+   [
+    "n",
+    "Қарзлар: МБ ставкасини қайтариш",
+    "Тугма энди фоизнинг ўнг томонида."
+   ],
+   [
+    "f",
+    "ИНПС: меҳнат ҳақи бўлмаган даромад",
+    "Даромаднинг бир қисмидан ЖШДС бор, ИНПС эса йўқ бўлса, даромад 1С даги «ИНПС» устуни бўйича олинади, қатор текшириш учун белгиланади."
+   ],
+   [
+    "f",
+    "ИНПС: бадал фақат солиққа тортиладиган даромаддан",
+    "Солиққа тортилмайдиган сумма ўзи айирилади: 1С файлида «НДФЛ» устуни бўйича, 4-илова шаклида имтиёз устунлари бўйича."
+   ],
+   [
+    "f",
+    "ИНПС: норезидентлар",
+    "Ҳисоботга энди кирмайди, уларни белги қўйиб қўшиш мумкин."
    ],
    [
     "n",
     "ИНПС: 4-илова шакли",
-    "ЖШДС ва ижтимоий солиқ ҳисоб-китобидаги .xltx файли ИНПС ҳисоботига айланади. Шу ой даромади олинади, даромади йўқ ходимлар кирмайди."
+    "Ф.И.О. солиқ базасидан олинади, солиқ изоҳлари кўринади, ЖШДС даромад билан солиштирилади."
    ],
    [
     "n",
-    "ИНПС учун қўлланма",
-    "«?» тугмаси, «ИНПС»: файлни 1C дан қандай олиш, расмлар билан."
+    "Қарзлар: ставкани рўйхатда ўзгартириш мумкин",
+    "Фоизни босинг ва ўзингизникини ёзинг, даромад дарҳол қайта ҳисобланади. Ўзгартирилган ставка ажратиб кўрсатилади ва Excelда белгиланади, МБ ставкасини битта тугма билан қайтариш мумкин."
    ],
    [
     "n",
-    "Ҳисобот: «Рўйхатни тозалаш» тугмаси",
-    "Ҳамма кўчирмаларни бирданига ёпади, уларни қайтариш мумкин. Ҳисобот тилларида байроқлар пайдо бўлди."
+    "Барча тугмаларда белгилар",
+    "Ҳамма бўлимларда ва ўрнатувчида, бир услубда."
+   ],
+   [
+    "n",
+    "Билдиришномалар ўзи йўқолади",
+    "10 сониядан кейин, «Қайтариш» ёки «Очиш» тугмаси бўлса, 15 сониядан кейин. Сичқончани устига олиб борсангиз, вақт тўхтайди. Хатолар ёпилмагунча туради."
    ]
   ],
   "en": [
    [
+    "n",
+    "Loans: choosing the contract",
+    "For a debt at the start of the card, the contract is chosen separately from the lender. If it is not in the list, type it in."
+   ],
+   [
+    "n",
+    "Loans: any date can be entered",
+    "For a debt at the start of the 1C card, 01.01.2026 and any other date now work. The calculation runs up to 2099."
+   ],
+   [
+    "n",
+    "Loans: “Clear list” is at the top",
+    "The button is next to the company selector."
+   ],
+   [
+    "n",
+    "The program works faster",
+    "A long loan list and a report with dozens of rows open noticeably faster."
+   ],
+   [
     "f",
-    "Smooth edges",
-    "Icons, the logo and the amount arrows are drawn smoothly on an ordinary monitor too."
+    "“Undo” no longer erases new edits",
+    "Undoing a deletion could remove a loan or company that you changed right after it."
+   ],
+   [
+    "f",
+    "Notifications no longer cover the “Total” row",
+    "The company name in Loans is also shown more fully."
+   ],
+   [
+    "f",
+    "Several files at once",
+    "Loans and INPS take one file; the program now tells you about the others."
    ],
    [
     "n",
-    "Settings",
-    "Arranged in two columns, everything is visible at once."
+    "Loans: each rate in its own row",
+    "If a loan has two Central Bank rates, the amount, balance and income are shown for each. They can be changed separately and are split in Excel too."
    ],
    [
     "n",
-    "Help",
-    "How to download Annex 4 from my.soliq.uz for the INPS report, with pictures."
+    "Loans: “Clear list” button",
+    "Deletes all loans of the selected company. The program asks first, and the list can be restored."
    ],
    [
     "n",
-    "INPS: Annex 4 form",
-    "The .xltx file from the income and social tax return becomes an INPS report. Income for the month is taken; employees without income are left out."
+    "Loans: restore the Central Bank rate",
+    "The button is now to the right of the percentage."
+   ],
+   [
+    "f",
+    "INPS: income that is not pay",
+    "If part of the income has income tax but no INPS, the income is taken from the «ИНПС» column of 1C and the row is marked for checking."
+   ],
+   [
+    "f",
+    "INPS: contribution only on taxable income",
+    "The non-taxable amount is deducted automatically: by the «НДФЛ» column in a 1C file and by the relief columns in Annex 4."
+   ],
+   [
+    "f",
+    "INPS: non-residents",
+    "No longer included in the report, a tick box adds them."
    ],
    [
     "n",
-    "Guide for INPS",
-    "The “?” button, “INPS”: where to get the file in 1C, with pictures."
+    "INPS: Annex 4",
+    "Names come from the tax database, its notes are shown, income tax is checked against income."
    ],
    [
     "n",
-    "Report: “Clear list” button",
-    "Closes all statements at once, and you can bring them back. Report languages now have flags."
+    "Loans: the rate can be changed in the list",
+    "Click the percentage and type your own, the income is recalculated at once. A changed rate is highlighted and marked in Excel, and one button restores the Central Bank rate."
+   ],
+   [
+    "n",
+    "Icons on all buttons",
+    "In every section and in the installer, in one style."
+   ],
+   [
+    "n",
+    "Notifications close by themselves",
+    "After 10 seconds, or 15 if there is an “Undo” or “Open” button. Hover over it to pause. Errors stay until you close them."
    ]
   ]
  }
