@@ -1,15 +1,20 @@
 {
- "version": "0.10.4",
+ "version": "0.11.0",
  "date": "29.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.10.4/Pul-Oqimlari-0.10.4.exe",
- "size": 53460992,
- "sha256": "6a1a3adc184d5a6e813ef2e9b5abc2e04edc86a6b89c8bbfa0274be1bb7a75a3",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.11.0/Pul-Oqimlari-0.11.0.exe",
+ "size": 68971008,
+ "sha256": "9be1f7c8f2620858864232766836075a0299fb264abdb5ac9f7ce64e86805a5d",
  "notes": {
   "ru": [
    [
-    "f",
-    "Акциз по тоннам и килограммам",
-    "В 0.10.3 вес переводился в литры, а в законе есть отдельная ставка за тонну. Теперь берётся она, плотность вписывать не нужно. Расчёты акциза по весу из 0.10.3 проверьте заново."
+    "n",
+    "Видео в каждом инструменте",
+    "Короткий ролик показывает, куда нажать и что впишется. 22 ролика на русском и узбекском, интернет не нужен."
+   ],
+   [
+    "n",
+    "Кнопка «Как пользоваться»",
+    "Открывает видео и шаги рядом с работой. Файл и вписанные суммы не пропадают."
    ],
    [
     "n",
@@ -67,9 +72,9 @@
     "Где взять файлы, каждый экран с номерами, все функции, пример и что делать, если что-то не так. Откройте «Помощь»."
    ],
    [
-    "n",
-    "Трастбанк: выписка из нового кабинета",
-    "Читаются оба вида: с остатками и список операций без остатков. Во втором остаток на начало впишите сами."
+    "f",
+    "Акциз по тоннам и килограммам",
+    "В 0.10.3 вес переводился в литры, а в законе есть отдельная ставка за тонну. Теперь берётся она, плотность вписывать не нужно. Расчёты акциза по весу из 0.10.3 проверьте заново."
    ],
    [
     "f",
@@ -100,18 +105,18 @@
     "f",
     "НДС: не тот реестр",
     "Если загружен похожий, но другой реестр 1С, программа говорит, какой нужен."
-   ],
-   [
-    "f",
-    "Пустой отчёт вместо ошибки",
-    "Если программа не узнала таблицу в выписке, она теперь так и говорит, а не показывает нули."
    ]
   ],
   "uz": [
    [
-    "f",
-    "Tonna va kilogramm bo‘yicha aksiz",
-    "0.10.3 da og‘irlik litrga aylantirilardi, qonunda esa tonna uchun alohida stavka bor. Endi shu stavka olinadi, zichlik yozish shart emas. 0.10.3 dagi og‘irlik bo‘yicha aksiz hisoblarini qayta tekshiring."
+    "n",
+    "Har bir asbobda video",
+    "Qisqa rolik qayerni bosish va nima chiqishini ko‘rsatadi. O‘zbek va rus tilida 22 ta rolik, internet kerak emas."
+   ],
+   [
+    "n",
+    "“Qanday ishlatiladi” tugmasi",
+    "Ish yonida video va qadamlarni ochadi. Fayl va yozilgan summalar yo‘qolmaydi."
    ],
    [
     "n",
@@ -169,9 +174,9 @@
     "Fayllarni qayerdan olish, raqamlangan oynalar, hamma imkoniyatlar, misol va biror narsa noto‘g‘ri bo‘lsa nima qilish. “Yordam”ni oching."
    ],
    [
-    "n",
-    "Trastbank: yangi kabinetdan ko‘chirma",
-    "Ikkala turi ham o‘qiladi: qoldiqli va qoldiqsiz operatsiyalar ro‘yxati. Ikkinchisida bosh qoldiqni o‘zingiz yozing."
+    "f",
+    "Tonna va kilogramm bo‘yicha aksiz",
+    "0.10.3 da og‘irlik litrga aylantirilardi, qonunda esa tonna uchun alohida stavka bor. Endi shu stavka olinadi, zichlik yozish shart emas. 0.10.3 dagi og‘irlik bo‘yicha aksiz hisoblarini qayta tekshiring."
    ],
    [
     "f",
@@ -202,18 +207,18 @@
     "f",
     "QQS: boshqa reyestr",
     "O‘xshash, lekin boshqa 1C reyestri yuklansa, dastur qaysi biri kerakligini aytadi."
-   ],
-   [
-    "f",
-    "Xato o‘rniga bo‘sh hisobot",
-    "Dastur ko‘chirmadagi jadvalni tanimasa, endi nol ko‘rsatmaydi, buni aytadi."
    ]
   ],
   "kr": [
    [
-    "f",
-    "Тонна ва килограмм бўйича акциз",
-    "0.10.3 да оғирлик литрга айлантириларди, қонунда эса тонна учун алоҳида ставка бор. Энди шу ставка олинади, зичлик ёзиш шарт эмас. 0.10.3 даги оғирлик бўйича акциз ҳисобларини қайта текширинг."
+    "n",
+    "Ҳар бир асбобда видео",
+    "Қисқа ролик қаерни босиш ва нима чиқишини кўрсатади. Ўзбек ва рус тилида 22 та ролик, интернет керак эмас."
+   ],
+   [
+    "n",
+    "“Қандай ишлатилади” тугмаси",
+    "Иш ёнида видео ва қадамларни очади. Файл ва ёзилган суммалар йўқолмайди."
    ],
    [
     "n",
@@ -271,9 +276,9 @@
     "Файлларни қаердан олиш, рақамланган ойналар, ҳамма имкониятлар, мисол ва бирор нарса нотўғри бўлса нима қилиш. “Ёрдам”ни очинг."
    ],
    [
-    "n",
-    "Трастбанк: янги кабинетдан кўчирма",
-    "Иккала тури ҳам ўқилади: қолдиқли ва қолдиқсиз операциялар рўйхати. Иккинчисида бош қолдиқни ўзингиз ёзинг."
+    "f",
+    "Тонна ва килограмм бўйича акциз",
+    "0.10.3 да оғирлик литрга айлантириларди, қонунда эса тонна учун алоҳида ставка бор. Энди шу ставка олинади, зичлик ёзиш шарт эмас. 0.10.3 даги оғирлик бўйича акциз ҳисобларини қайта текширинг."
    ],
    [
     "f",
@@ -304,18 +309,18 @@
     "f",
     "ҚҚС: бошқа реестр",
     "Ўхшаш, лекин бошқа 1С реестри юкланса, дастур қайси бири кераклигини айтади."
-   ],
-   [
-    "f",
-    "Хато ўрнига бўш ҳисобот",
-    "Дастур кўчирмадаги жадвални танимаса, энди ноль кўрсатмайди, буни айтади."
    ]
   ],
   "en": [
    [
-    "f",
-    "Excise on tonnes and kilograms",
-    "In 0.10.3 weight was converted to litres, but the law has a separate rate per tonne. It is now used and no density is needed. Check excise by weight calculated in 0.10.3 again."
+    "n",
+    "A video in every tool",
+    "A short clip shows where to press and what comes out. 22 clips in Russian and Uzbek, no internet needed."
+   ],
+   [
+    "n",
+    "“How to use” button",
+    "Opens the video and steps next to your work. The file and the amounts you entered stay."
    ],
    [
     "n",
@@ -373,9 +378,9 @@
     "Where to get the files, every screen with numbers, all functions, an example and what to do if something is wrong. Open “Help”."
    ],
    [
-    "n",
-    "Trastbank: statement from the new online bank",
-    "Both kinds are read: with balances and a list of transactions without them. For the second, enter the opening balance yourself."
+    "f",
+    "Excise on tonnes and kilograms",
+    "In 0.10.3 weight was converted to litres, but the law has a separate rate per tonne. It is now used and no density is needed. Check excise by weight calculated in 0.10.3 again."
    ],
    [
     "f",
@@ -406,11 +411,6 @@
     "f",
     "VAT: wrong register",
     "If a similar but different 1C register is loaded, the program says which one is needed."
-   ],
-   [
-    "f",
-    "An empty report instead of an error",
-    "If the program does not recognise the table in a statement, it now says so and does not show zeros."
    ]
   ]
  }
