@@ -1,20 +1,25 @@
 {
- "version": "0.10.3",
+ "version": "0.10.4",
  "date": "29.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.10.3/Pul-Oqimlari-0.10.3.exe",
- "size": 52631040,
- "sha256": "e7f2ac772231283cefe05faa13067a6b721bfcc323cd68dfe16ba2f42d0532b2",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.10.4/Pul-Oqimlari-0.10.4.exe",
+ "size": 53460992,
+ "sha256": "6a1a3adc184d5a6e813ef2e9b5abc2e04edc86a6b89c8bbfa0274be1bb7a75a3",
  "notes": {
   "ru": [
    [
-    "n",
-    "Нефтепродукты и газ: тонны и килограммы",
-    "На всех вкладках количество можно вписать в литрах, тоннах или кг. Для веса нужна плотность."
+    "f",
+    "Акциз по тоннам и килограммам",
+    "В 0.10.3 вес переводился в литры, а в законе есть отдельная ставка за тонну. Теперь берётся она, плотность вписывать не нужно. Расчёты акциза по весу из 0.10.3 проверьте заново."
    ],
    [
     "n",
-    "Цена на АЗС: закупка за тонну",
-    "Цена видна за литр, за тонну и за всю партию."
+    "Выписка: добавить строку",
+    "Если выписка прочитана не полностью, видно, сколько не хватает до итогов банка. Пропущенный платёж можно вписать."
+   ],
+   [
+    "n",
+    "НДС из суммы: в калькуляторах",
+    "Инструмент «Выделить или начислить НДС» перенесён из раздела «Файлы»."
    ],
    [
     "n",
@@ -68,6 +73,21 @@
    ],
    [
     "f",
+    "Кнопки периода в займах",
+    "Нажимается вся кнопка, а не только её край."
+   ],
+   [
+    "f",
+    "Меню слева",
+    "Нажатие на «Калькуляторы» или «Файлы» всегда открывает их список."
+   ],
+   [
+    "f",
+    "Выписка: названия и назначения",
+    "Меньше пустых и обрезанных назначений. Оплата покупателя с его кредитного счёта больше не считается кредитом банка."
+   ],
+   [
+    "f",
     "Ввод даты",
     "Точки ставятся сами, рядом есть календарь, ошибка не появляется раньше времени."
    ],
@@ -89,14 +109,19 @@
   ],
   "uz": [
    [
-    "n",
-    "Neft mahsulotlari va gaz: tonna va kilogramm",
-    "Hamma oynada miqdorni litr, tonna yoki kg da yozish mumkin. Og‘irlik uchun zichlik kerak."
+    "f",
+    "Tonna va kilogramm bo‘yicha aksiz",
+    "0.10.3 da og‘irlik litrga aylantirilardi, qonunda esa tonna uchun alohida stavka bor. Endi shu stavka olinadi, zichlik yozish shart emas. 0.10.3 dagi og‘irlik bo‘yicha aksiz hisoblarini qayta tekshiring."
    ],
    [
     "n",
-    "AYOQSH narxi: tonna uchun xarid",
-    "Narx litr, tonna va butun partiya uchun ko‘rinadi."
+    "Ko‘chirma: qator qo‘shish",
+    "Ko‘chirma to‘liq o‘qilmasa, bank jamiga qancha yetmayotgani ko‘rinadi. Tushib qolgan to‘lovni yozish mumkin."
+   ],
+   [
+    "n",
+    "Summadan QQS: kalkulyatorlarda",
+    "“QQSni ajratish yoki qo‘shish” asbobi “Fayllar” bo‘limidan ko‘chirildi."
    ],
    [
     "n",
@@ -150,6 +175,21 @@
    ],
    [
     "f",
+    "Qarzlardagi davr tugmalari",
+    "Faqat cheti emas, butun tugma bosiladi."
+   ],
+   [
+    "f",
+    "Chapdagi menyu",
+    "“Kalkulyatorlar” yoki “Fayllar” bosilganda doim ularning ro‘yxati ochiladi."
+   ],
+   [
+    "f",
+    "Ko‘chirma: nom va maqsadlar",
+    "Bo‘sh va kesilgan to‘lov maqsadlari kamaydi. Xaridor o‘z kredit hisobidan to‘lasa, bu endi bank krediti deb hisoblanmaydi."
+   ],
+   [
+    "f",
     "Sana kiritish",
     "Nuqtalar o‘zi qo‘yiladi, yonida kalendar bor, xato vaqtidan oldin chiqmaydi."
    ],
@@ -171,14 +211,19 @@
   ],
   "kr": [
    [
-    "n",
-    "Нефть маҳсулотлари ва газ: тонна ва килограмм",
-    "Ҳамма ойнада миқдорни литр, тонна ёки кг да ёзиш мумкин. Оғирлик учун зичлик керак."
+    "f",
+    "Тонна ва килограмм бўйича акциз",
+    "0.10.3 да оғирлик литрга айлантириларди, қонунда эса тонна учун алоҳида ставка бор. Энди шу ставка олинади, зичлик ёзиш шарт эмас. 0.10.3 даги оғирлик бўйича акциз ҳисобларини қайта текширинг."
    ],
    [
     "n",
-    "АЁҚШ нархи: тонна учун харид",
-    "Нарх литр, тонна ва бутун партия учун кўринади."
+    "Кўчирма: қатор қўшиш",
+    "Кўчирма тўлиқ ўқилмаса, банк жамига қанча етмаётгани кўринади. Тушиб қолган тўловни ёзиш мумкин."
+   ],
+   [
+    "n",
+    "Суммадан ҚҚС: калькуляторларда",
+    "“ҚҚСни ажратиш ёки қўшиш” асбоби “Файллар” бўлимидан кўчирилди."
    ],
    [
     "n",
@@ -232,6 +277,21 @@
    ],
    [
     "f",
+    "Қарзлардаги давр тугмалари",
+    "Фақат чети эмас, бутун тугма босилади."
+   ],
+   [
+    "f",
+    "Чапдаги меню",
+    "“Калькуляторлар” ёки “Файллар” босилганда доим уларнинг рўйхати очилади."
+   ],
+   [
+    "f",
+    "Кўчирма: ном ва мақсадлар",
+    "Бўш ва кесилган тўлов мақсадлари камайди. Харидор ўз кредит ҳисобидан тўласа, бу энди банк кредити деб ҳисобланмайди."
+   ],
+   [
+    "f",
     "Сана киритиш",
     "Нуқталар ўзи қўйилади, ёнида календарь бор, хато вақтидан олдин чиқмайди."
    ],
@@ -253,14 +313,19 @@
   ],
   "en": [
    [
-    "n",
-    "Fuel and gas: tonnes and kilograms",
-    "On every tab the quantity can be entered in litres, tonnes or kg. Weight needs the density."
+    "f",
+    "Excise on tonnes and kilograms",
+    "In 0.10.3 weight was converted to litres, but the law has a separate rate per tonne. It is now used and no density is needed. Check excise by weight calculated in 0.10.3 again."
    ],
    [
     "n",
-    "Pump price: purchase per tonne",
-    "The price is shown per litre, per tonne and for the whole batch."
+    "Statement: add a row",
+    "If a statement is not read completely, you see how much is missing to match the bank totals. The missing payment can be entered."
+   ],
+   [
+    "n",
+    "VAT from an amount: in calculators",
+    "The “Extract or add VAT” tool has moved from “Files”."
    ],
    [
     "n",
@@ -311,6 +376,21 @@
     "n",
     "Trastbank: statement from the new online bank",
     "Both kinds are read: with balances and a list of transactions without them. For the second, enter the opening balance yourself."
+   ],
+   [
+    "f",
+    "Period buttons in loans",
+    "The whole button works now, not just its edge."
+   ],
+   [
+    "f",
+    "Menu on the left",
+    "Pressing “Calculators” or “Files” always opens their list."
+   ],
+   [
+    "f",
+    "Statement: names and purposes",
+    "Fewer empty and cut payment purposes. A customer paying from its loan account is no longer treated as a bank loan."
    ],
    [
     "f",
