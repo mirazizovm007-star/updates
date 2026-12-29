@@ -1,11 +1,46 @@
 {
- "version": "0.11.0",
- "date": "29.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.11.0/Pul-Oqimlari-0.11.0.exe",
- "size": 68971008,
- "sha256": "9be1f7c8f2620858864232766836075a0299fb264abdb5ac9f7ce64e86805a5d",
+ "version": "0.13.0",
+ "date": "30.12.2026",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.13.0/Pul-Oqimlari-0.13.0.exe",
+ "size": 77245440,
+ "sha256": "5a49313d54dced74b0680a4bb49c98159ac12739736f2cd8564a890a775c19f3",
  "notes": {
   "ru": [
+   [
+    "n",
+    "Новый раздел «Документы»",
+    "55 шаблонов: договоры, счета, акты, накладные, кадры, приказы и письма. Реквизиты вписываете один раз, готовый документ сохраняется в Word."
+   ],
+   [
+    "n",
+    "Комплекты и журнал",
+    "Выберите событие, например «Принимаем работника», и получите все нужные бумаги сразу. Журнал показывает, что осталось заполнить."
+   ],
+   [
+    "n",
+    "Бланки и свои шаблоны Word",
+    "Загрузите бланк фирмы, и документы выйдут на нём. Любой свой файл Word можно превратить в шаблон: оформление сохранится."
+   ],
+   [
+    "n",
+    "Общая копия",
+    "Документы и карточки фирм входят в резервную копию в «Настройках»."
+   ],
+   [
+    "n",
+    "Подпись и печать на PDF",
+    "Новый инструмент в разделе «Файлы». Фото подписи или печати очищается от фона и ставится мышью на документ, размер в миллиметрах."
+   ],
+   [
+    "n",
+    "Картинки не хранятся",
+    "Подпись и печать исчезают после закрытия программы и никуда не отправляются."
+   ],
+   [
+    "n",
+    "Статотчёты: в разработке",
+    "Новый раздел считает 10 форм статистики по ведомости 1С. Раздел ещё проверяется: сверяйте каждую цифру перед отправкой."
+   ],
    [
     "n",
     "Видео в каждом инструменте",
@@ -52,26 +87,6 @@
     "По литрам и весу в тоннах или килограммах. Вкладка «Литры и тонны»."
    ],
    [
-    "n",
-    "Курсовая разница: текущий курс",
-    "Видно курс Центробанка на сегодня и сумму по нему."
-   ],
-   [
-    "n",
-    "НДС: инструкция со снимками 1С",
-    "Каждый шаг в 1С показан на картинке: отчёт НДС, счёт 4410 и нужный реестр."
-   ],
-   [
-    "n",
-    "Суммы видно сразу",
-    "При вводе цифры сами делятся на тысячи: 1 000 000. Так во всех разделах."
-   ],
-   [
-    "n",
-    "Полные инструкции: НДС и Файлы",
-    "Где взять файлы, каждый экран с номерами, все функции, пример и что делать, если что-то не так. Откройте «Помощь»."
-   ],
-   [
     "f",
     "Акциз по тоннам и килограммам",
     "В 0.10.3 вес переводился в литры, а в законе есть отдельная ставка за тонну. Теперь берётся она, плотность вписывать не нужно. Расчёты акциза по весу из 0.10.3 проверьте заново."
@@ -90,24 +105,44 @@
     "f",
     "Выписка: названия и назначения",
     "Меньше пустых и обрезанных назначений. Оплата покупателя с его кредитного счёта больше не считается кредитом банка."
-   ],
-   [
-    "f",
-    "Ввод даты",
-    "Точки ставятся сами, рядом есть календарь, ошибка не появляется раньше времени."
-   ],
-   [
-    "f",
-    "Длинные списки",
-    "Цифры в списке из сотен сотрудников набираются без задержки."
-   ],
-   [
-    "f",
-    "НДС: не тот реестр",
-    "Если загружен похожий, но другой реестр 1С, программа говорит, какой нужен."
    ]
   ],
   "uz": [
+   [
+    "n",
+    "Yangi “Hujjatlar” bo‘limi",
+    "55 ta shablon: shartnoma, hisob, dalolatnoma, yuk xati, kadrlar, buyruq va xatlar. Rekvizitlarni bir marta yozasiz, tayyor hujjat Wordda saqlanadi."
+   ],
+   [
+    "n",
+    "To‘plamlar va jurnal",
+    "Voqeani tanlang, masalan “Xodim ishga olinadi”, va kerakli hamma qog‘ozni birdan oling. Jurnal nimani to‘ldirish kerakligini ko‘rsatadi."
+   ],
+   [
+    "n",
+    "Blankalar va o‘z Word shablonlaringiz",
+    "Firma blankasini yuklang, hujjatlar unda chiqadi. Istalgan Word faylingizni shablonga aylantirish mumkin: bezagi saqlanadi."
+   ],
+   [
+    "n",
+    "Umumiy nusxa",
+    "Hujjatlar va firma kartochkalari “Sozlamalar”dagi zaxira nusxaga kiradi."
+   ],
+   [
+    "n",
+    "PDFga imzo va muhr",
+    "“Fayllar” bo‘limida yangi asbob. Imzo yoki muhr fotosi fondan tozalanadi va hujjatga sichqoncha bilan qo‘yiladi, o‘lchami millimetrda."
+   ],
+   [
+    "n",
+    "Rasmlar saqlanmaydi",
+    "Dastur yopilgandan keyin imzo va muhr yo‘qoladi va hech qayerga yuborilmaydi."
+   ],
+   [
+    "n",
+    "Statistika hisobotlari: ishlab chiqilmoqda",
+    "Yangi bo‘lim 1C vedomosti bo‘yicha 10 ta statistika shaklini hisoblaydi. Bo‘lim hali tekshirilmoqda: yuborishdan oldin har bir raqamni solishtiring."
+   ],
    [
     "n",
     "Har bir asbobda video",
@@ -154,26 +189,6 @@
     "Litr va tonna yoki kilogrammdagi og‘irlik bo‘yicha. “Litr va tonna” oynasi."
    ],
    [
-    "n",
-    "Kurs farqi: joriy kurs",
-    "Markaziy bankning bugungi kursi va shu kursdagi summa ko‘rinadi."
-   ],
-   [
-    "n",
-    "QQS: 1C rasmlari bilan qo‘llanma",
-    "1C dagi har bir qadam rasmda ko‘rsatilgan: QQS hisoboti, 4410 hisobi va kerakli reyestr."
-   ],
-   [
-    "n",
-    "Summalar darrov aniq ko‘rinadi",
-    "Yozganda raqamlar minglarga o‘zi ajraladi: 1 000 000. Hamma bo‘limlarda shunday."
-   ],
-   [
-    "n",
-    "To‘liq qo‘llanmalar: QQS va Fayllar",
-    "Fayllarni qayerdan olish, raqamlangan oynalar, hamma imkoniyatlar, misol va biror narsa noto‘g‘ri bo‘lsa nima qilish. “Yordam”ni oching."
-   ],
-   [
     "f",
     "Tonna va kilogramm bo‘yicha aksiz",
     "0.10.3 da og‘irlik litrga aylantirilardi, qonunda esa tonna uchun alohida stavka bor. Endi shu stavka olinadi, zichlik yozish shart emas. 0.10.3 dagi og‘irlik bo‘yicha aksiz hisoblarini qayta tekshiring."
@@ -192,24 +207,44 @@
     "f",
     "Ko‘chirma: nom va maqsadlar",
     "Bo‘sh va kesilgan to‘lov maqsadlari kamaydi. Xaridor o‘z kredit hisobidan to‘lasa, bu endi bank krediti deb hisoblanmaydi."
-   ],
-   [
-    "f",
-    "Sana kiritish",
-    "Nuqtalar o‘zi qo‘yiladi, yonida kalendar bor, xato vaqtidan oldin chiqmaydi."
-   ],
-   [
-    "f",
-    "Uzun ro‘yxatlar",
-    "Yuzlab xodimli ro‘yxatda raqamlar kechikmasdan yoziladi."
-   ],
-   [
-    "f",
-    "QQS: boshqa reyestr",
-    "O‘xshash, lekin boshqa 1C reyestri yuklansa, dastur qaysi biri kerakligini aytadi."
    ]
   ],
   "kr": [
+   [
+    "n",
+    "Янги “Ҳужжатлар” бўлими",
+    "55 та шаблон: шартнома, ҳисоб, далолатнома, юк хати, кадрлар, буйруқ ва хатлар. Реквизитларни бир марта ёзасиз, тайёр ҳужжат Word да сақланади."
+   ],
+   [
+    "n",
+    "Тўпламлар ва журнал",
+    "Воқеани танланг, масалан “Ходим ишга олинади”, ва керакли ҳамма қоғозни бирдан олинг. Журнал нимани тўлдириш кераклигини кўрсатади."
+   ],
+   [
+    "n",
+    "Бланкалар ва ўз Word шаблонларингиз",
+    "Фирма бланкасини юкланг, ҳужжатлар унда чиқади. Исталган Word файлингизни шаблонга айлантириш мумкин: безаги сақланади."
+   ],
+   [
+    "n",
+    "Умумий нусха",
+    "Ҳужжатлар ва фирма карточкалари “Созламалар”даги захира нусхага киради."
+   ],
+   [
+    "n",
+    "PDFга имзо ва муҳр",
+    "“Файллар” бўлимида янги асбоб. Имзо ёки муҳр фотоси фондан тозаланади ва ҳужжатга сичқонча билан қўйилади, ўлчами миллиметрда."
+   ],
+   [
+    "n",
+    "Расмлар сақланмайди",
+    "Дастур ёпилгандан кейин имзо ва муҳр йўқолади ва ҳеч қаерга юборилмайди."
+   ],
+   [
+    "n",
+    "Статистика ҳисоботлари: ишлаб чиқилмоқда",
+    "Янги бўлим 1С ведомости бўйича 10 та статистика шаклини ҳисоблайди. Бўлим ҳали текширилмоқда: юборишдан олдин ҳар бир рақамни солиштиринг."
+   ],
    [
     "n",
     "Ҳар бир асбобда видео",
@@ -256,26 +291,6 @@
     "Литр ва тонна ёки килограммдаги оғирлик бўйича. “Литр ва тонна” ойнаси."
    ],
    [
-    "n",
-    "Курс фарқи: жорий курс",
-    "Марказий банкнинг бугунги курси ва шу курсдаги сумма кўринади."
-   ],
-   [
-    "n",
-    "ҚҚС: 1С расмлари билан қўлланма",
-    "1С даги ҳар бир қадам расмда кўрсатилган: ҚҚС ҳисоботи, 4410 ҳисоби ва керакли реестр."
-   ],
-   [
-    "n",
-    "Суммалар дарров аниқ кўринади",
-    "Ёзганда рақамлар мингларга ўзи ажралади: 1 000 000. Ҳамма бўлимларда шундай."
-   ],
-   [
-    "n",
-    "Тўлиқ қўлланмалар: ҚҚС ва Файллар",
-    "Файлларни қаердан олиш, рақамланган ойналар, ҳамма имкониятлар, мисол ва бирор нарса нотўғри бўлса нима қилиш. “Ёрдам”ни очинг."
-   ],
-   [
     "f",
     "Тонна ва килограмм бўйича акциз",
     "0.10.3 да оғирлик литрга айлантириларди, қонунда эса тонна учун алоҳида ставка бор. Энди шу ставка олинади, зичлик ёзиш шарт эмас. 0.10.3 даги оғирлик бўйича акциз ҳисобларини қайта текширинг."
@@ -294,24 +309,44 @@
     "f",
     "Кўчирма: ном ва мақсадлар",
     "Бўш ва кесилган тўлов мақсадлари камайди. Харидор ўз кредит ҳисобидан тўласа, бу энди банк кредити деб ҳисобланмайди."
-   ],
-   [
-    "f",
-    "Сана киритиш",
-    "Нуқталар ўзи қўйилади, ёнида календарь бор, хато вақтидан олдин чиқмайди."
-   ],
-   [
-    "f",
-    "Узун рўйхатлар",
-    "Юзлаб ходимли рўйхатда рақамлар кечикмасдан ёзилади."
-   ],
-   [
-    "f",
-    "ҚҚС: бошқа реестр",
-    "Ўхшаш, лекин бошқа 1С реестри юкланса, дастур қайси бири кераклигини айтади."
    ]
   ],
   "en": [
+   [
+    "n",
+    "New section: Documents",
+    "55 templates: contracts, invoices, acts, waybills, HR, orders and letters. Enter your details once and save the finished document to Word."
+   ],
+   [
+    "n",
+    "Sets and journal",
+    "Choose an event, such as “Hiring an employee”, and get all the papers at once. The journal shows what is left to fill in."
+   ],
+   [
+    "n",
+    "Letterheads and your own Word templates",
+    "Upload your company letterhead and documents come out on it. Any Word file of yours can become a template: its look is kept."
+   ],
+   [
+    "n",
+    "One backup",
+    "Documents and company cards are part of the backup in “Settings”."
+   ],
+   [
+    "n",
+    "Signature and stamp on a PDF",
+    "A new tool in “Files”. A photo of a signature or stamp is cleared of its background and placed on the document with the mouse, sized in millimetres."
+   ],
+   [
+    "n",
+    "Pictures are not stored",
+    "The signature and stamp disappear when the program is closed and are not sent anywhere."
+   ],
+   [
+    "n",
+    "Statistics: in development",
+    "A new section fills in 10 statistics forms from a 1C trial balance. It is still being tested: check every figure before you submit."
+   ],
    [
     "n",
     "A video in every tool",
@@ -358,26 +393,6 @@
     "From litres and weight in tonnes or kilograms. The “Litres and tonnes” tab."
    ],
    [
-    "n",
-    "Exchange difference: current rate",
-    "Shows today’s Central Bank rate and the amount at that rate."
-   ],
-   [
-    "n",
-    "VAT: guide with 1C pictures",
-    "Every step in 1C is shown: the VAT report, account 4410 and the right register."
-   ],
-   [
-    "n",
-    "Amounts are clear at once",
-    "Digits are grouped by thousands as you type: 1 000 000. The same in all sections."
-   ],
-   [
-    "n",
-    "Full guides: VAT and Files",
-    "Where to get the files, every screen with numbers, all functions, an example and what to do if something is wrong. Open “Help”."
-   ],
-   [
     "f",
     "Excise on tonnes and kilograms",
     "In 0.10.3 weight was converted to litres, but the law has a separate rate per tonne. It is now used and no density is needed. Check excise by weight calculated in 0.10.3 again."
@@ -396,21 +411,6 @@
     "f",
     "Statement: names and purposes",
     "Fewer empty and cut payment purposes. A customer paying from its loan account is no longer treated as a bank loan."
-   ],
-   [
-    "f",
-    "Date input",
-    "Dots are added automatically, there is a calendar, and errors no longer appear too early."
-   ],
-   [
-    "f",
-    "Long lists",
-    "Typing in a list of hundreds of employees is no longer delayed."
-   ],
-   [
-    "f",
-    "VAT: wrong register",
-    "If a similar but different 1C register is loaded, the program says which one is needed."
    ]
   ]
  }
