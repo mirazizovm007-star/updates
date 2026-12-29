@@ -1,316 +1,296 @@
 {
- "version": "0.9.0",
+ "version": "0.10.2",
  "date": "29.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.9.0/Pul-Oqimlari-0.9.0.exe",
- "size": 38216192,
- "sha256": "5722785d29d4ecb44c6f6217841ed88a7378e4ae2898967536d36fb0cccd8bc7",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.10.2/Pul-Oqimlari-0.10.2.exe",
+ "size": 51821056,
+ "sha256": "2662609772f9a2d8e465b7b807a36a64fb2b8dbc0de2ca71fd91bdc11afad888",
  "notes": {
   "ru": [
    [
     "n",
-    "Новый раздел: Файлы",
-    "10 инструментов без интернета. Исходные файлы не меняются, результат сохраняется отдельно."
+    "Новый раздел: Калькуляторы",
+    "Все налоги фирмы, зарплата, пеня, дивиденды, цена и наценка, курсовая разница. Под результатом видно, как он посчитан."
    ],
    [
     "n",
-    "PDF: объединить и сжать",
-    "Страницы можно переставить, повернуть и убрать. При сжатии видно, как будут читаться цифры."
+    "Нефтепродукты и газ",
+    "Акциз и НДС из суммы продаж, цена на АЗС, испарение, литры в тонны."
    ],
    [
     "n",
-    "Excel: сравнить, найти повторы, исправить, подставить, проверить",
-    "Отличия двух файлов, повторные платежи, числа и даты текстом, данные по ИНН, ошибки в ИНН, ПИНФЛ, счетах и МФО."
+    "Расчёт от суммы на руки",
+    "Для зарплаты и дивидендов: программа найдёт, сколько начислить."
    ],
    [
     "n",
-    "НДС, сумма прописью и алфавит",
-    "Для одной суммы и для целой колонки Excel. На русском и узбекском, вместе с новой латиницей."
+    "Ставки и курсы обновляются сами",
+    "Раз в день программа скачивает курсы и ставки. Проверку можно выключить в настройках, свои ставки не меняются."
    ],
    [
     "n",
-    "НДС: несколько фирм сразу",
-    "Перетащите файлы всех фирм вместе. Программа разложит их по ИНН и покажет, где НДС сошёлся, а где нет."
+    "Топливо: найти плотность",
+    "По литрам и весу в тоннах или килограммах. Вкладка «Литры и тонны»."
    ],
    [
     "n",
-    "НДС: отметка «проверено»",
-    "Проверенная строка уходит из списка. Можно добавить примечание. Если суммы изменятся, строка вернётся."
+    "Курсовая разница: текущий курс",
+    "Видно курс Центробанка на сегодня и сумму по нему."
    ],
    [
     "n",
-    "НДС: итог по поставщикам",
-    "Видно, у кого больше расхождений. Кнопка копирует готовый текст, который можно отправить поставщику."
+    "НДС: инструкция со снимками 1С",
+    "Каждый шаг в 1С показан на картинке: отчёт НДС, счёт 4410 и нужный реестр."
    ],
    [
     "n",
-    "НДС: ставка, ИНН и другой месяц",
-    "Отдельными списками: НДС не 12% от суммы, ошибки в ИНН и номере, фактуры из другого месяца."
+    "Суммы видно сразу",
+    "При вводе цифры сами делятся на тысячи: 1 000 000. Так во всех разделах."
    ],
    [
     "n",
-    "Новый раздел: сверка НДС",
-    "Сравнивает НДС в 1С и в отчёте my.soliq.uz, показывает, какие фактуры не совпали и что исправить. Скидки подтверждаются по счёту 4410."
+    "Полные инструкции: НДС и Файлы",
+    "Где взять файлы, каждый экран с номерами, все функции, пример и что делать, если что-то не так. Откройте «Помощь»."
    ],
    [
     "n",
-    "НДС: разница пересчитывается сама",
-    "Исправили в 1С и сохранили отчёт в тот же файл: программа перечитает его и покажет, как изменилась разница."
-   ],
-   [
-    "n",
-    "Займы: счёт 5820",
-    "В некоторых базах 1С выданные займы стоят на 5820. Такая карточка теперь загружается в «Мы дали»."
-   ],
-   [
-    "n",
-    "Займы: «Мы дали» и «Мы взяли»",
-    "Выданные займы (5830, 0690) теперь тоже в программе: кто должен, сколько вернул, остаток и срок возврата. Полученные займы на вкладке «Мы взяли»."
-   ],
-   [
-    "n",
-    "Займы: сводка",
-    "Сколько должны вам и сколько вы. Займы между вашими фирмами сверяются: видно, какой операции не хватает."
+    "Трастбанк: выписка из нового кабинета",
+    "Читаются оба вида: с остатками и список операций без остатков. Во втором остаток на начало впишите сами."
    ],
    [
     "f",
-    "Займы: карточка за месяц или квартал",
-    "Программа не понимала начало периода и при повторной загрузке снова спрашивала про старый долг."
+    "Ввод даты",
+    "Точки ставятся сами, рядом есть календарь, ошибка не появляется раньше времени."
    ],
    [
     "f",
-    "Займы: «Возврат займа» в своём Excel",
-    "Раньше операция с таким названием считалась получением займа."
+    "Длинные списки",
+    "Цифры в списке из сотен сотрудников набираются без задержки."
+   ],
+   [
+    "f",
+    "НДС: не тот реестр",
+    "Если загружен похожий, но другой реестр 1С, программа говорит, какой нужен."
+   ],
+   [
+    "f",
+    "Пустой отчёт вместо ошибки",
+    "Если программа не узнала таблицу в выписке, она теперь так и говорит, а не показывает нули."
    ]
   ],
   "uz": [
    [
     "n",
-    "Yangi bo‘lim: Fayllar",
-    "Internetsiz 10 ta asbob. Asl fayllar o‘zgarmaydi, natija alohida saqlanadi."
+    "Yangi bo‘lim: Kalkulyatorlar",
+    "Firmaning hamma soliqlari, ish haqi, penya, dividendlar, narx va ustama, kurs farqi. Natija ostida u qanday hisoblangani ko‘rinadi."
    ],
    [
     "n",
-    "PDF: birlashtirish va kichraytirish",
-    "Sahifalarni joyini almashtirish, burish va olib tashlash mumkin. Kichraytirishda raqamlar qanday o‘qilishi ko‘rinadi."
+    "Neft mahsulotlari va gaz",
+    "Savdo summasidan aksiz va QQS, AYOQSH narxi, bug‘lanish, litrdan tonnaga."
    ],
    [
     "n",
-    "Excel: solishtirish, takrorlarni topish, tuzatish, qo‘yish, tekshirish",
-    "Ikki fayl farqlari, takror to‘lovlar, matn bo‘lgan son va sanalar, STIR bo‘yicha ma’lumot, STIR, JSHSHIR, hisob va MFO xatolari."
+    "Qo‘lga tegadigan summadan hisoblash",
+    "Ish haqi va dividendlar uchun: dastur qancha hisoblash kerakligini topadi."
    ],
    [
     "n",
-    "QQS, summa so‘z bilan va alifbo",
-    "Bitta summa va Excelning butun ustuni uchun. Ruscha va o‘zbekcha, yangi lotin bilan birga."
+    "Stavka va kurslar o‘zi yangilanadi",
+    "Dastur kuniga bir marta kurs va stavkalarni yuklab oladi. Tekshiruvni sozlamalarda o‘chirish mumkin, o‘z stavkalaringiz o‘zgarmaydi."
    ],
    [
     "n",
-    "QQS: bir nechta firma birdaniga",
-    "Hamma firmalarning fayllarini birga tashlang. Dastur ularni STIR bo‘yicha ajratib, QQS qayerda mos, qayerda mos emasligini ko‘rsatadi."
+    "Yoqilg‘i: zichlikni topish",
+    "Litr va tonna yoki kilogrammdagi og‘irlik bo‘yicha. “Litr va tonna” oynasi."
    ],
    [
     "n",
-    "QQS: “tekshirildi” belgisi",
-    "Tekshirilgan qator ro‘yxatdan chiqadi. Izoh yozish mumkin. Summalar o‘zgarsa, qator qaytadi."
+    "Kurs farqi: joriy kurs",
+    "Markaziy bankning bugungi kursi va shu kursdagi summa ko‘rinadi."
    ],
    [
     "n",
-    "QQS: yetkazib beruvchilar bo‘yicha jami",
-    "Kimda farq ko‘pligi ko‘rinadi. Tugma yetkazib beruvchiga yuborish uchun tayyor matnni nusxalaydi."
+    "QQS: 1C rasmlari bilan qo‘llanma",
+    "1C dagi har bir qadam rasmda ko‘rsatilgan: QQS hisoboti, 4410 hisobi va kerakli reyestr."
    ],
    [
     "n",
-    "QQS: stavka, STIR va boshqa oy",
-    "Alohida ro‘yxatlar: QQS summaning 12% i emas, STIR va raqamdagi xatolar, boshqa oydagi fakturalar."
+    "Summalar darrov aniq ko‘rinadi",
+    "Yozganda raqamlar minglarga o‘zi ajraladi: 1 000 000. Hamma bo‘limlarda shunday."
    ],
    [
     "n",
-    "Yangi bo‘lim: QQS solishtirish",
-    "1C va my.soliq.uz hisobotidagi QQSni solishtiradi, qaysi fakturalar mos kelmagani va nimani tuzatish kerakligini ko‘rsatadi. Skidkalar 4410 hisobi bo‘yicha tasdiqlanadi."
+    "To‘liq qo‘llanmalar: QQS va Fayllar",
+    "Fayllarni qayerdan olish, raqamlangan oynalar, hamma imkoniyatlar, misol va biror narsa noto‘g‘ri bo‘lsa nima qilish. “Yordam”ni oching."
    ],
    [
     "n",
-    "QQS: farq o‘zi qayta hisoblanadi",
-    "1C da tuzatib, hisobotni o‘sha faylga saqlang: dastur uni qayta o‘qiydi va farq qanday o‘zgarganini ko‘rsatadi."
-   ],
-   [
-    "n",
-    "Qarzlar: 5820 hisob",
-    "Ba’zi 1C bazalarida berilgan qarzlar 5820 da turadi. Bunday kartochka endi “Biz berganmiz”ga yuklanadi."
-   ],
-   [
-    "n",
-    "Qarzlar: “Biz berganmiz” va “Biz olganmiz”",
-    "Berilgan qarzlar (5830, 0690) endi dasturda: kim qarzdor, qancha qaytargan, qoldiq va muddat. Olingan qarzlar “Biz olganmiz” bo‘limida."
-   ],
-   [
-    "n",
-    "Qarzlar: jamlanma",
-    "Sizga qancha va siz qancha qarzdorsiz. Firmalaringiz o‘rtasidagi qarzlar solishtiriladi: qaysi operatsiya yetishmasligi ko‘rinadi."
+    "Trastbank: yangi kabinetdan ko‘chirma",
+    "Ikkala turi ham o‘qiladi: qoldiqli va qoldiqsiz operatsiyalar ro‘yxati. Ikkinchisida bosh qoldiqni o‘zingiz yozing."
    ],
    [
     "f",
-    "Qarzlar: oy yoki chorak kartochkasi",
-    "Dastur davr boshini tushunmasdi va qayta yuklaganda eski qarz haqida yana so‘rardi."
+    "Sana kiritish",
+    "Nuqtalar o‘zi qo‘yiladi, yonida kalendar bor, xato vaqtidan oldin chiqmaydi."
    ],
    [
     "f",
-    "Qarzlar: o‘z Excelingizdagi “Возврат займа”",
-    "Ilgari bunday nomli operatsiya qarz olish deb hisoblanardi."
+    "Uzun ro‘yxatlar",
+    "Yuzlab xodimli ro‘yxatda raqamlar kechikmasdan yoziladi."
+   ],
+   [
+    "f",
+    "QQS: boshqa reyestr",
+    "O‘xshash, lekin boshqa 1C reyestri yuklansa, dastur qaysi biri kerakligini aytadi."
+   ],
+   [
+    "f",
+    "Xato o‘rniga bo‘sh hisobot",
+    "Dastur ko‘chirmadagi jadvalni tanimasa, endi nol ko‘rsatmaydi, buni aytadi."
    ]
   ],
   "kr": [
    [
     "n",
-    "Янги бўлим: Файллар",
-    "Интернетсиз 10 та асбоб. Асл файллар ўзгармайди, натижа алоҳида сақланади."
+    "Янги бўлим: Калькуляторлар",
+    "Фирманинг ҳамма солиқлари, иш ҳақи, пеня, дивидендлар, нарх ва устама, курс фарқи. Натижа остида у қандай ҳисоблангани кўринади."
    ],
    [
     "n",
-    "PDF: бирлаштириш ва кичрайтириш",
-    "Саҳифаларни жойини алмаштириш, буриш ва олиб ташлаш мумкин. Кичрайтиришда рақамлар қандай ўқилиши кўринади."
+    "Нефть маҳсулотлари ва газ",
+    "Савдо суммасидан акциз ва ҚҚС, АЁҚШ нархи, буғланиш, литрдан тоннага."
    ],
    [
     "n",
-    "Excel: солиштириш, такрорларни топиш, тузатиш, қўйиш, текшириш",
-    "Икки файл фарқлари, такрор тўловлар, матн бўлган сон ва саналар, СТИР бўйича маълумот, СТИР, ЖШШИР, ҳисоб ва МФО хатолари."
+    "Қўлга тегадиган суммадан ҳисоблаш",
+    "Иш ҳақи ва дивидендлар учун: дастур қанча ҳисоблаш кераклигини топади."
    ],
    [
     "n",
-    "ҚҚС, сумма сўз билан ва алифбо",
-    "Битта сумма ва Excelнинг бутун устуни учун. Русча ва ўзбекча, янги лотин билан бирга."
+    "Ставка ва курслар ўзи янгиланади",
+    "Дастур кунига бир марта курс ва ставкаларни юклаб олади. Текширувни созламаларда ўчириш мумкин, ўз ставкаларингиз ўзгармайди."
    ],
    [
     "n",
-    "ҚҚС: бир нечта фирма бирданига",
-    "Ҳамма фирмаларнинг файлларини бирга ташланг. Дастур уларни СТИР бўйича ажратиб, ҚҚС қаерда мос, қаерда мос эмаслигини кўрсатади."
+    "Ёқилғи: зичликни топиш",
+    "Литр ва тонна ёки килограммдаги оғирлик бўйича. “Литр ва тонна” ойнаси."
    ],
    [
     "n",
-    "ҚҚС: «текширилди» белгиси",
-    "Текширилган қатор рўйхатдан чиқади. Изоҳ ёзиш мумкин. Суммалар ўзгарса, қатор қайтади."
+    "Курс фарқи: жорий курс",
+    "Марказий банкнинг бугунги курси ва шу курсдаги сумма кўринади."
    ],
    [
     "n",
-    "ҚҚС: етказиб берувчилар бўйича жами",
-    "Кимда фарқ кўплиги кўринади. Тугма етказиб берувчига юбориш учун тайёр матнни нусхалайди."
+    "ҚҚС: 1С расмлари билан қўлланма",
+    "1С даги ҳар бир қадам расмда кўрсатилган: ҚҚС ҳисоботи, 4410 ҳисоби ва керакли реестр."
    ],
    [
     "n",
-    "ҚҚС: ставка, СТИР ва бошқа ой",
-    "Алоҳида рўйхатлар: ҚҚС сумманинг 12% и эмас, СТИР ва рақамдаги хатолар, бошқа ойдаги фактуралар."
+    "Суммалар дарров аниқ кўринади",
+    "Ёзганда рақамлар мингларга ўзи ажралади: 1 000 000. Ҳамма бўлимларда шундай."
    ],
    [
     "n",
-    "Янги бўлим: ҚҚС солиштириш",
-    "1С ва my.soliq.uz ҳисоботидаги ҚҚСни солиштиради, қайси фактуралар мос келмагани ва нимани тузатиш кераклигини кўрсатади. Скидкалар 4410 ҳисоби бўйича тасдиқланади."
+    "Тўлиқ қўлланмалар: ҚҚС ва Файллар",
+    "Файлларни қаердан олиш, рақамланган ойналар, ҳамма имкониятлар, мисол ва бирор нарса нотўғри бўлса нима қилиш. “Ёрдам”ни очинг."
    ],
    [
     "n",
-    "ҚҚС: фарқ ўзи қайта ҳисобланади",
-    "1С да тузатиб, ҳисоботни ўша файлга сақланг: дастур уни қайта ўқийди ва фарқ қандай ўзгарганини кўрсатади."
-   ],
-   [
-    "n",
-    "Қарзлар: 5820 ҳисоб",
-    "Баъзи 1С базаларида берилган қарзлар 5820 да туради. Бундай карточка энди «Биз берганмиз»га юкланади."
-   ],
-   [
-    "n",
-    "Қарзлар: «Биз берганмиз» ва «Биз олганмиз»",
-    "Берилган қарзлар (5830, 0690) энди дастурда: ким қарздор, қанча қайтарган, қолдиқ ва муддат. Олинган қарзлар «Биз олганмиз» бўлимида."
-   ],
-   [
-    "n",
-    "Қарзлар: жамланма",
-    "Сизга қанча ва сиз қанча қарздорсиз. Фирмаларингиз ўртасидаги қарзлар солиштирилади: қайси операция етишмаслиги кўринади."
+    "Трастбанк: янги кабинетдан кўчирма",
+    "Иккала тури ҳам ўқилади: қолдиқли ва қолдиқсиз операциялар рўйхати. Иккинчисида бош қолдиқни ўзингиз ёзинг."
    ],
    [
     "f",
-    "Қарзлар: ой ёки чорак карточкаси",
-    "Дастур давр бошини тушунмасди ва қайта юклаганда эски қарз ҳақида яна сўрарди."
+    "Сана киритиш",
+    "Нуқталар ўзи қўйилади, ёнида календарь бор, хато вақтидан олдин чиқмайди."
    ],
    [
     "f",
-    "Қарзлар: ўз Excelингиздаги «Возврат займа»",
-    "Илгари бундай номли операция қарз олиш деб ҳисобланарди."
+    "Узун рўйхатлар",
+    "Юзлаб ходимли рўйхатда рақамлар кечикмасдан ёзилади."
+   ],
+   [
+    "f",
+    "ҚҚС: бошқа реестр",
+    "Ўхшаш, лекин бошқа 1С реестри юкланса, дастур қайси бири кераклигини айтади."
+   ],
+   [
+    "f",
+    "Хато ўрнига бўш ҳисобот",
+    "Дастур кўчирмадаги жадвални танимаса, энди ноль кўрсатмайди, буни айтади."
    ]
   ],
   "en": [
    [
     "n",
-    "New section: Files",
-    "10 tools that work offline. The original files are not changed, the result is saved separately."
+    "New section: Calculators",
+    "All company taxes, payroll, penalty, dividends, price and markup, exchange difference. Under the result you see how it was calculated."
    ],
    [
     "n",
-    "PDF: merge and compress",
-    "Pages can be moved, rotated and removed. When compressing you see how the figures will read."
+    "Fuel and gas",
+    "Excise and VAT from the sales amount, pump price, evaporation, litres to tonnes."
    ],
    [
     "n",
-    "Excel: compare, find duplicates, fix, fill in, check",
-    "Differences between two files, repeated payments, numbers and dates stored as text, data by TIN, errors in TIN, PINFL, accounts and MFO."
+    "Calculation from the net amount",
+    "For payroll and dividends: the program finds the gross amount."
    ],
    [
     "n",
-    "VAT, amount in words and alphabet",
-    "For one amount and for a whole Excel column. In Russian and Uzbek, including the new Latin alphabet."
+    "Rates update by themselves",
+    "Once a day the program downloads exchange and tax rates. The check can be turned off in Settings, your own rates are not changed."
    ],
    [
     "n",
-    "VAT: several companies at once",
-    "Drag the files of all companies together. The program sorts them by TIN and shows where VAT matches and where it does not."
+    "Fuel: find the density",
+    "From litres and weight in tonnes or kilograms. The “Litres and tonnes” tab."
    ],
    [
     "n",
-    "VAT: “checked” mark",
-    "A checked row leaves the list. You can add a note. If the amounts change, the row comes back."
+    "Exchange difference: current rate",
+    "Shows today’s Central Bank rate and the amount at that rate."
    ],
    [
     "n",
-    "VAT: total by supplier",
-    "You see who has the most differences. A button copies a ready text to send to the supplier."
+    "VAT: guide with 1C pictures",
+    "Every step in 1C is shown: the VAT report, account 4410 and the right register."
    ],
    [
     "n",
-    "VAT: rate, TIN and another month",
-    "Separate lists: VAT is not 12% of the amount, errors in the TIN and number, invoices from another month."
+    "Amounts are clear at once",
+    "Digits are grouped by thousands as you type: 1 000 000. The same in all sections."
    ],
    [
     "n",
-    "New section: VAT check",
-    "Compares the VAT in 1C with the my.soliq.uz report and shows which invoices do not match and what to fix. Discounts are confirmed against account 4410."
+    "Full guides: VAT and Files",
+    "Where to get the files, every screen with numbers, all functions, an example and what to do if something is wrong. Open “Help”."
    ],
    [
     "n",
-    "VAT: the difference is recalculated by itself",
-    "Correct 1C and save the report to the same file: the program rereads it and shows how the difference changed."
-   ],
-   [
-    "n",
-    "Loans: account 5820",
-    "In some 1C databases loans given are on 5820. Such a card now loads into “We gave”."
-   ],
-   [
-    "n",
-    "Loans: “We gave” and “We took”",
-    "Loans given (5830, 0690) are now in the program: who owes, how much was repaid, the balance and the repayment date. Loans received are on the “We took” tab."
-   ],
-   [
-    "n",
-    "Loans: summary",
-    "How much you are owed and how much you owe. Loans between your companies are compared: you see which operation is missing."
+    "Trastbank: statement from the new online bank",
+    "Both kinds are read: with balances and a list of transactions without them. For the second, enter the opening balance yourself."
    ],
    [
     "f",
-    "Loans: card for a month or quarter",
-    "The program did not understand the start of the period and asked about the old debt again on reloading."
+    "Date input",
+    "Dots are added automatically, there is a calendar, and errors no longer appear too early."
    ],
    [
     "f",
-    "Loans: “Возврат займа” in your own Excel",
-    "An operation with this name used to be counted as a loan received."
+    "Long lists",
+    "Typing in a list of hundreds of employees is no longer delayed."
+   ],
+   [
+    "f",
+    "VAT: wrong register",
+    "If a similar but different 1C register is loaded, the program says which one is needed."
+   ],
+   [
+    "f",
+    "An empty report instead of an error",
+    "If the program does not recognise the table in a statement, it now says so and does not show zeros."
    ]
   ]
  }
