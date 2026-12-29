@@ -1,11 +1,21 @@
 {
- "version": "0.10.2",
+ "version": "0.10.3",
  "date": "29.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.10.2/Pul-Oqimlari-0.10.2.exe",
- "size": 51821056,
- "sha256": "2662609772f9a2d8e465b7b807a36a64fb2b8dbc0de2ca71fd91bdc11afad888",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.10.3/Pul-Oqimlari-0.10.3.exe",
+ "size": 52631040,
+ "sha256": "e7f2ac772231283cefe05faa13067a6b721bfcc323cd68dfe16ba2f42d0532b2",
  "notes": {
   "ru": [
+   [
+    "n",
+    "Нефтепродукты и газ: тонны и килограммы",
+    "На всех вкладках количество можно вписать в литрах, тоннах или кг. Для веса нужна плотность."
+   ],
+   [
+    "n",
+    "Цена на АЗС: закупка за тонну",
+    "Цена видна за литр, за тонну и за всю партию."
+   ],
    [
     "n",
     "Новый раздел: Калькуляторы",
@@ -80,6 +90,16 @@
   "uz": [
    [
     "n",
+    "Neft mahsulotlari va gaz: tonna va kilogramm",
+    "Hamma oynada miqdorni litr, tonna yoki kg da yozish mumkin. Og‘irlik uchun zichlik kerak."
+   ],
+   [
+    "n",
+    "AYOQSH narxi: tonna uchun xarid",
+    "Narx litr, tonna va butun partiya uchun ko‘rinadi."
+   ],
+   [
+    "n",
     "Yangi bo‘lim: Kalkulyatorlar",
     "Firmaning hamma soliqlari, ish haqi, penya, dividendlar, narx va ustama, kurs farqi. Natija ostida u qanday hisoblangani ko‘rinadi."
    ],
@@ -152,6 +172,16 @@
   "kr": [
    [
     "n",
+    "Нефть маҳсулотлари ва газ: тонна ва килограмм",
+    "Ҳамма ойнада миқдорни литр, тонна ёки кг да ёзиш мумкин. Оғирлик учун зичлик керак."
+   ],
+   [
+    "n",
+    "АЁҚШ нархи: тонна учун харид",
+    "Нарх литр, тонна ва бутун партия учун кўринади."
+   ],
+   [
+    "n",
     "Янги бўлим: Калькуляторлар",
     "Фирманинг ҳамма солиқлари, иш ҳақи, пеня, дивидендлар, нарх ва устама, курс фарқи. Натижа остида у қандай ҳисоблангани кўринади."
    ],
@@ -222,6 +252,16 @@
    ]
   ],
   "en": [
+   [
+    "n",
+    "Fuel and gas: tonnes and kilograms",
+    "On every tab the quantity can be entered in litres, tonnes or kg. Weight needs the density."
+   ],
+   [
+    "n",
+    "Pump price: purchase per tonne",
+    "The price is shown per litre, per tonne and for the whole batch."
+   ],
    [
     "n",
     "New section: Calculators",
