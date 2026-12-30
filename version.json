@@ -1,11 +1,21 @@
 {
- "version": "0.13.1",
+ "version": "0.13.3",
  "date": "30.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.13.1/Pul-Oqimlari-0.13.1.exe",
- "size": 78348288,
- "sha256": "c82018d93118165acbab878769d1ddea8e332d71d90b4465e14636cf74ec6c29",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.13.3/M3-Studio-0.13.3.exe",
+ "size": 78428672,
+ "sha256": "4a3ab7c54ec7453c2080781bb19150326952d709e437ab920174ad4e933d8b26",
  "notes": {
   "ru": [
+   [
+    "n",
+    "Новое название: M3 Studio",
+    "Раньше программа называлась «Пул оқимлари». Ваши настройки, займы и документы на месте. Раздел с выпиской и отчёт в Excel называются по-прежнему."
+   ],
+   [
+    "n",
+    "«Документы»: в разработке",
+    "Раздел работает, но ещё проверяется. Перед подписью проверьте текст, суммы и реквизиты."
+   ],
    [
     "n",
     "Документы: реквизиты по ИНН",
@@ -77,16 +87,6 @@
     "Инструмент «Выделить или начислить НДС» перенесён из раздела «Файлы»."
    ],
    [
-    "n",
-    "Новый раздел: Калькуляторы",
-    "Все налоги фирмы, зарплата, пеня, дивиденды, цена и наценка, курсовая разница. Под результатом видно, как он посчитан."
-   ],
-   [
-    "n",
-    "Нефтепродукты и газ",
-    "Акциз и НДС из суммы продаж, цена на АЗС, испарение, литры в тонны."
-   ],
-   [
     "f",
     "Акциз по тоннам и килограммам",
     "В 0.10.3 вес переводился в литры, а в законе есть отдельная ставка за тонну. Теперь берётся она, плотность вписывать не нужно. Расчёты акциза по весу из 0.10.3 проверьте заново."
@@ -108,6 +108,16 @@
    ]
   ],
   "uz": [
+   [
+    "n",
+    "Yangi nom: M3 Studio",
+    "Ilgari dastur “Пул оқимлари” deb atalgan. Sozlamalar, qarzlar va hujjatlaringiz joyida. Ko‘chirma bo‘limi va Excel hisoboti avvalgidek ataladi."
+   ],
+   [
+    "n",
+    "“Hujjatlar”: ishlab chiqilmoqda",
+    "Bo‘lim ishlaydi, lekin hali tekshirilmoqda. Imzolashdan oldin matn, summa va rekvizitlarni tekshiring."
+   ],
    [
     "n",
     "Hujjatlar: STIR bo‘yicha rekvizitlar",
@@ -179,16 +189,6 @@
     "“QQSni ajratish yoki qo‘shish” asbobi “Fayllar” bo‘limidan ko‘chirildi."
    ],
    [
-    "n",
-    "Yangi bo‘lim: Kalkulyatorlar",
-    "Firmaning hamma soliqlari, ish haqi, penya, dividendlar, narx va ustama, kurs farqi. Natija ostida u qanday hisoblangani ko‘rinadi."
-   ],
-   [
-    "n",
-    "Neft mahsulotlari va gaz",
-    "Savdo summasidan aksiz va QQS, AYOQSH narxi, bug‘lanish, litrdan tonnaga."
-   ],
-   [
     "f",
     "Tonna va kilogramm bo‘yicha aksiz",
     "0.10.3 da og‘irlik litrga aylantirilardi, qonunda esa tonna uchun alohida stavka bor. Endi shu stavka olinadi, zichlik yozish shart emas. 0.10.3 dagi og‘irlik bo‘yicha aksiz hisoblarini qayta tekshiring."
@@ -210,6 +210,16 @@
    ]
   ],
   "kr": [
+   [
+    "n",
+    "Янги ном: M3 Studio",
+    "Илгари дастур «Пул оқимлари» деб аталган. Созламалар, қарзлар ва ҳужжатларингиз жойида. Кўчирма бўлими ва Excel ҳисоботи аввалгидек аталади."
+   ],
+   [
+    "n",
+    "“Ҳужжатлар”: ишлаб чиқилмоқда",
+    "Бўлим ишлайди, лекин ҳали текширилмоқда. Имзолашдан олдин матн, сумма ва реквизитларни текширинг."
+   ],
    [
     "n",
     "Ҳужжатлар: СТИР бўйича реквизитлар",
@@ -281,16 +291,6 @@
     "“ҚҚСни ажратиш ёки қўшиш” асбоби “Файллар” бўлимидан кўчирилди."
    ],
    [
-    "n",
-    "Янги бўлим: Калькуляторлар",
-    "Фирманинг ҳамма солиқлари, иш ҳақи, пеня, дивидендлар, нарх ва устама, курс фарқи. Натижа остида у қандай ҳисоблангани кўринади."
-   ],
-   [
-    "n",
-    "Нефть маҳсулотлари ва газ",
-    "Савдо суммасидан акциз ва ҚҚС, АЁҚШ нархи, буғланиш, литрдан тоннага."
-   ],
-   [
     "f",
     "Тонна ва килограмм бўйича акциз",
     "0.10.3 да оғирлик литрга айлантириларди, қонунда эса тонна учун алоҳида ставка бор. Энди шу ставка олинади, зичлик ёзиш шарт эмас. 0.10.3 даги оғирлик бўйича акциз ҳисобларини қайта текширинг."
@@ -312,6 +312,16 @@
    ]
   ],
   "en": [
+   [
+    "n",
+    "New name: M3 Studio",
+    "The program used to be called “Пул оқимлари”. Your settings, loans and documents are still here. The statement section and the Excel report keep their name."
+   ],
+   [
+    "n",
+    "Documents: in development",
+    "The section works but is still being tested. Check the text, amounts and details before signing."
+   ],
    [
     "n",
     "Documents: details by INN",
@@ -381,16 +391,6 @@
     "n",
     "VAT from an amount: in calculators",
     "The “Extract or add VAT” tool has moved from “Files”."
-   ],
-   [
-    "n",
-    "New section: Calculators",
-    "All company taxes, payroll, penalty, dividends, price and markup, exchange difference. Under the result you see how it was calculated."
-   ],
-   [
-    "n",
-    "Fuel and gas",
-    "Excise and VAT from the sales amount, pump price, evaporation, litres to tonnes."
    ],
    [
     "f",
