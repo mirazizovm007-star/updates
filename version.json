@@ -1,11 +1,26 @@
 {
- "version": "0.13.0",
+ "version": "0.13.1",
  "date": "30.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.13.0/Pul-Oqimlari-0.13.0.exe",
- "size": 77245440,
- "sha256": "5a49313d54dced74b0680a4bb49c98159ac12739736f2cd8564a890a775c19f3",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.13.1/Pul-Oqimlari-0.13.1.exe",
+ "size": 78348288,
+ "sha256": "c82018d93118165acbab878769d1ddea8e332d71d90b4465e14636cf74ec6c29",
  "notes": {
   "ru": [
+   [
+    "n",
+    "Документы: реквизиты по ИНН",
+    "Впишите ИНН или ПИНФЛ, и реквизиты встанут сами: из ваших карточек и открытых выписок. Новые фирмы можно брать из Didox, если вы его подключите."
+   ],
+   [
+    "n",
+    "Документы: списки из Excel и текста",
+    "Карточки фирм и сотрудников загружаются из Excel. Реквизиты из письма или договора программа разложит по полям сама."
+   ],
+   [
+    "n",
+    "Документы на новом алфавите",
+    "Языки: русский, узбекский кириллицей, латиницей и новым алфавитом."
+   ],
    [
     "n",
     "Новый раздел «Документы»",
@@ -72,21 +87,6 @@
     "Акциз и НДС из суммы продаж, цена на АЗС, испарение, литры в тонны."
    ],
    [
-    "n",
-    "Расчёт от суммы на руки",
-    "Для зарплаты и дивидендов: программа найдёт, сколько начислить."
-   ],
-   [
-    "n",
-    "Ставки и курсы обновляются сами",
-    "Раз в день программа скачивает курсы и ставки. Проверку можно выключить в настройках, свои ставки не меняются."
-   ],
-   [
-    "n",
-    "Топливо: найти плотность",
-    "По литрам и весу в тоннах или килограммах. Вкладка «Литры и тонны»."
-   ],
-   [
     "f",
     "Акциз по тоннам и килограммам",
     "В 0.10.3 вес переводился в литры, а в законе есть отдельная ставка за тонну. Теперь берётся она, плотность вписывать не нужно. Расчёты акциза по весу из 0.10.3 проверьте заново."
@@ -108,6 +108,21 @@
    ]
   ],
   "uz": [
+   [
+    "n",
+    "Hujjatlar: STIR bo‘yicha rekvizitlar",
+    "STIR yoki JSHSHIRni yozing, rekvizitlar o‘zi qo‘yiladi: kartochkalaringiz va ochiq ko‘chirmalardan. Didoxni ulasangiz, yangi firmalar undan keladi."
+   ],
+   [
+    "n",
+    "Hujjatlar: Excel va matndan ro‘yxat",
+    "Firma va xodim kartochkalari Exceldan yuklanadi. Xat yoki shartnomadagi rekvizitlarni dastur maydonlarga o‘zi joylaydi."
+   ],
+   [
+    "n",
+    "Yangi alifbodagi hujjatlar",
+    "Tillar: rus, o‘zbek kirill, lotin va yangi alifbo."
+   ],
    [
     "n",
     "Yangi “Hujjatlar” bo‘limi",
@@ -174,21 +189,6 @@
     "Savdo summasidan aksiz va QQS, AYOQSH narxi, bug‘lanish, litrdan tonnaga."
    ],
    [
-    "n",
-    "Qo‘lga tegadigan summadan hisoblash",
-    "Ish haqi va dividendlar uchun: dastur qancha hisoblash kerakligini topadi."
-   ],
-   [
-    "n",
-    "Stavka va kurslar o‘zi yangilanadi",
-    "Dastur kuniga bir marta kurs va stavkalarni yuklab oladi. Tekshiruvni sozlamalarda o‘chirish mumkin, o‘z stavkalaringiz o‘zgarmaydi."
-   ],
-   [
-    "n",
-    "Yoqilg‘i: zichlikni topish",
-    "Litr va tonna yoki kilogrammdagi og‘irlik bo‘yicha. “Litr va tonna” oynasi."
-   ],
-   [
     "f",
     "Tonna va kilogramm bo‘yicha aksiz",
     "0.10.3 da og‘irlik litrga aylantirilardi, qonunda esa tonna uchun alohida stavka bor. Endi shu stavka olinadi, zichlik yozish shart emas. 0.10.3 dagi og‘irlik bo‘yicha aksiz hisoblarini qayta tekshiring."
@@ -210,6 +210,21 @@
    ]
   ],
   "kr": [
+   [
+    "n",
+    "Ҳужжатлар: СТИР бўйича реквизитлар",
+    "СТИР ёки ЖШШИРни ёзинг, реквизитлар ўзи қўйилади: карточкаларингиз ва очиқ кўчирмалардан. Didoxни уласангиз, янги фирмалар ундан келади."
+   ],
+   [
+    "n",
+    "Ҳужжатлар: Excel ва матндан рўйхат",
+    "Фирма ва ходим карточкалари Excelдан юкланади. Хат ёки шартномадаги реквизитларни дастур майдонларга ўзи жойлайди."
+   ],
+   [
+    "n",
+    "Янги алифбодаги ҳужжатлар",
+    "Тиллар: рус, ўзбек кирилл, лотин ва янги алифбо."
+   ],
    [
     "n",
     "Янги “Ҳужжатлар” бўлими",
@@ -276,21 +291,6 @@
     "Савдо суммасидан акциз ва ҚҚС, АЁҚШ нархи, буғланиш, литрдан тоннага."
    ],
    [
-    "n",
-    "Қўлга тегадиган суммадан ҳисоблаш",
-    "Иш ҳақи ва дивидендлар учун: дастур қанча ҳисоблаш кераклигини топади."
-   ],
-   [
-    "n",
-    "Ставка ва курслар ўзи янгиланади",
-    "Дастур кунига бир марта курс ва ставкаларни юклаб олади. Текширувни созламаларда ўчириш мумкин, ўз ставкаларингиз ўзгармайди."
-   ],
-   [
-    "n",
-    "Ёқилғи: зичликни топиш",
-    "Литр ва тонна ёки килограммдаги оғирлик бўйича. “Литр ва тонна” ойнаси."
-   ],
-   [
     "f",
     "Тонна ва килограмм бўйича акциз",
     "0.10.3 да оғирлик литрга айлантириларди, қонунда эса тонна учун алоҳида ставка бор. Энди шу ставка олинади, зичлик ёзиш шарт эмас. 0.10.3 даги оғирлик бўйича акциз ҳисобларини қайта текширинг."
@@ -312,6 +312,21 @@
    ]
   ],
   "en": [
+   [
+    "n",
+    "Documents: details by INN",
+    "Enter an INN or PINFL and the details fill in from your cards and open statements. New companies can come from Didox if you connect it."
+   ],
+   [
+    "n",
+    "Documents: lists from Excel and text",
+    "Company and employee cards load from Excel. Details from a letter or contract are sorted into the fields."
+   ],
+   [
+    "n",
+    "Documents in the new alphabet",
+    "Languages: Russian, Uzbek in Cyrillic, Latin and the new alphabet."
+   ],
    [
     "n",
     "New section: Documents",
@@ -376,21 +391,6 @@
     "n",
     "Fuel and gas",
     "Excise and VAT from the sales amount, pump price, evaporation, litres to tonnes."
-   ],
-   [
-    "n",
-    "Calculation from the net amount",
-    "For payroll and dividends: the program finds the gross amount."
-   ],
-   [
-    "n",
-    "Rates update by themselves",
-    "Once a day the program downloads exchange and tax rates. The check can be turned off in Settings, your own rates are not changed."
-   ],
-   [
-    "n",
-    "Fuel: find the density",
-    "From litres and weight in tonnes or kilograms. The “Litres and tonnes” tab."
    ],
    [
     "f",
