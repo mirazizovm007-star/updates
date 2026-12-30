@@ -1,11 +1,31 @@
 {
- "version": "0.13.4",
+ "version": "0.13.5",
  "date": "30.12.2026",
- "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.13.4/M3-Studio-0.13.4.exe",
- "size": 80062464,
- "sha256": "bffb8e770749c563e1c3b9421998fa10eeabd02b6d27ac22df1c6759ebe64326",
+ "file": "https://github.com/mirazizovm007-star/updates/releases/download/v0.13.5/M3-Studio-0.13.5.exe",
+ "size": 80897024,
+ "sha256": "cafa3c9681f44e663cd8f6a093d4157f994f9323e566f34adf4bf8658a2ae97b",
  "notes": {
   "ru": [
+   [
+    "f",
+    "«Документы» и «Статотчёты»",
+    "Нажатие в меню слева всегда возвращает в начало раздела. Начатый документ остаётся черновиком в журнале."
+   ],
+   [
+    "n",
+    "Похожие инструменты вместе",
+    "В «Файлах» 4 кнопки вместо 10, в «Калькуляторах» 7 вместо 9. Внутри вкладки. Открытый файл сам переходит в соседнюю вкладку."
+   ],
+   [
+    "n",
+    "Список проверяется за один раз",
+    "«Проверить список» находит ошибки в номерах, повторы, числа и даты текстом. Числа и даты исправит, остальное отметит."
+   ],
+   [
+    "n",
+    "Все функции на виду",
+    "«Документы» и «Статотчёты» начинаются с карточек. На главной любая карточка сразу открывает свой раздел."
+   ],
    [
     "n",
     "Нефтепродукты: файл для 1С",
@@ -85,29 +105,29 @@
     "n",
     "Статотчёты: в разработке",
     "Новый раздел считает 10 форм статистики по ведомости 1С. Раздел ещё проверяется: сверяйте каждую цифру перед отправкой."
-   ],
-   [
-    "n",
-    "Видео в каждом инструменте",
-    "Короткий ролик показывает, куда нажать и что впишется. 22 ролика на русском и узбекском, интернет не нужен."
-   ],
-   [
-    "n",
-    "Кнопка «Как пользоваться»",
-    "Открывает видео и шаги рядом с работой. Файл и вписанные суммы не пропадают."
-   ],
-   [
-    "n",
-    "Выписка: добавить строку",
-    "Если выписка прочитана не полностью, видно, сколько не хватает до итогов банка. Пропущенный платёж можно вписать."
-   ],
-   [
-    "f",
-    "Акциз по тоннам и килограммам",
-    "В 0.10.3 вес переводился в литры, а в законе есть отдельная ставка за тонну. Теперь берётся она, плотность вписывать не нужно. Расчёты акциза по весу из 0.10.3 проверьте заново."
    ]
   ],
   "uz": [
+   [
+    "f",
+    "“Hujjatlar” va “Statistika”",
+    "Chap menyudagi tugma har doim bo‘lim boshiga qaytaradi. Boshlangan hujjat jurnalda qoralama bo‘lib qoladi."
+   ],
+   [
+    "n",
+    "O‘xshash asboblar birga",
+    "“Fayllar”da 10 ta o‘rniga 4 ta, “Kalkulyatorlar”da 9 ta o‘rniga 7 ta tugma. Ichida oynalar. Ochilgan fayl qo‘shni oynaga o‘zi o‘tadi."
+   ],
+   [
+    "n",
+    "Ro‘yxat bir yo‘la tekshiriladi",
+    "“Ro‘yxatni tekshirish” raqamlardagi xato, takror, matn bo‘lgan son va sanalarni topadi. Son va sanani tuzatadi, qolganini belgilaydi."
+   ],
+   [
+    "n",
+    "Hamma vazifalar ko‘z oldida",
+    "“Hujjatlar” va “Statistika” kartochkalardan boshlanadi. Bosh sahifada har bir kartochka o‘z bo‘limini darhol ochadi."
+   ],
    [
     "n",
     "1C uchun fayl: neft mahsulotlari",
@@ -187,29 +207,29 @@
     "n",
     "Statistika hisobotlari: ishlab chiqilmoqda",
     "Yangi bo‘lim 1C vedomosti bo‘yicha 10 ta statistika shaklini hisoblaydi. Bo‘lim hali tekshirilmoqda: yuborishdan oldin har bir raqamni solishtiring."
-   ],
-   [
-    "n",
-    "Har bir asbobda video",
-    "Qisqa rolik qayerni bosish va nima chiqishini ko‘rsatadi. O‘zbek va rus tilida 22 ta rolik, internet kerak emas."
-   ],
-   [
-    "n",
-    "“Qanday ishlatiladi” tugmasi",
-    "Ish yonida video va qadamlarni ochadi. Fayl va yozilgan summalar yo‘qolmaydi."
-   ],
-   [
-    "n",
-    "Ko‘chirma: qator qo‘shish",
-    "Ko‘chirma to‘liq o‘qilmasa, bank jamiga qancha yetmayotgani ko‘rinadi. Tushib qolgan to‘lovni yozish mumkin."
-   ],
-   [
-    "f",
-    "Tonna va kilogramm bo‘yicha aksiz",
-    "0.10.3 da og‘irlik litrga aylantirilardi, qonunda esa tonna uchun alohida stavka bor. Endi shu stavka olinadi, zichlik yozish shart emas. 0.10.3 dagi og‘irlik bo‘yicha aksiz hisoblarini qayta tekshiring."
    ]
   ],
   "kr": [
+   [
+    "f",
+    "«Ҳужжатлар» ва «Статистика»",
+    "Чап менюдаги тугма ҳар доим бўлим бошига қайтаради. Бошланган ҳужжат журналда қоралама бўлиб қолади."
+   ],
+   [
+    "n",
+    "Ўхшаш асбоблар бирга",
+    "«Файллар»да 10 та ўрнига 4 та, «Калькуляторлар»да 9 та ўрнига 7 та тугма. Ичида ойналар. Очилган файл қўшни ойнага ўзи ўтади."
+   ],
+   [
+    "n",
+    "Рўйхат бир йўла текширилади",
+    "«Рўйхатни текшириш» рақамлардаги хато, такрор, матн бўлган сон ва саналарни топади. Сон ва санани тузатади, қолганини белгилайди."
+   ],
+   [
+    "n",
+    "Ҳамма вазифалар кўз олдида",
+    "«Ҳужжатлар» ва «Статистика» карточкалардан бошланади. Бош саҳифада ҳар бир карточка ўз бўлимини дарҳол очади."
+   ],
    [
     "n",
     "1С учун файл: нефть маҳсулотлари",
@@ -289,29 +309,29 @@
     "n",
     "Статистика ҳисоботлари: ишлаб чиқилмоқда",
     "Янги бўлим 1С ведомости бўйича 10 та статистика шаклини ҳисоблайди. Бўлим ҳали текширилмоқда: юборишдан олдин ҳар бир рақамни солиштиринг."
-   ],
-   [
-    "n",
-    "Ҳар бир асбобда видео",
-    "Қисқа ролик қаерни босиш ва нима чиқишини кўрсатади. Ўзбек ва рус тилида 22 та ролик, интернет керак эмас."
-   ],
-   [
-    "n",
-    "“Қандай ишлатилади” тугмаси",
-    "Иш ёнида видео ва қадамларни очади. Файл ва ёзилган суммалар йўқолмайди."
-   ],
-   [
-    "n",
-    "Кўчирма: қатор қўшиш",
-    "Кўчирма тўлиқ ўқилмаса, банк жамига қанча етмаётгани кўринади. Тушиб қолган тўловни ёзиш мумкин."
-   ],
-   [
-    "f",
-    "Тонна ва килограмм бўйича акциз",
-    "0.10.3 да оғирлик литрга айлантириларди, қонунда эса тонна учун алоҳида ставка бор. Энди шу ставка олинади, зичлик ёзиш шарт эмас. 0.10.3 даги оғирлик бўйича акциз ҳисобларини қайта текширинг."
    ]
   ],
   "en": [
+   [
+    "f",
+    "“Documents” and “Statistics”",
+    "The menu button on the left always returns to the start of the section. A document you began stays in the journal as a draft."
+   ],
+   [
+    "n",
+    "Similar tools together",
+    "“Files” has 4 buttons instead of 10, “Calculators” 7 instead of 9, with tabs inside. An open file moves to the next tab by itself."
+   ],
+   [
+    "n",
+    "A list is checked in one go",
+    "“Check a list” finds number errors, repeats, and numbers and dates stored as text. It corrects numbers and dates and marks the rest."
+   ],
+   [
+    "n",
+    "All functions in sight",
+    "“Documents” and “Statistics” start with cards. On the home page any card opens its section at once."
+   ],
    [
     "n",
     "Fuel: a file for 1C",
@@ -391,26 +411,6 @@
     "n",
     "Statistics: in development",
     "A new section fills in 10 statistics forms from a 1C trial balance. It is still being tested: check every figure before you submit."
-   ],
-   [
-    "n",
-    "A video in every tool",
-    "A short clip shows where to press and what comes out. 22 clips in Russian and Uzbek, no internet needed."
-   ],
-   [
-    "n",
-    "“How to use” button",
-    "Opens the video and steps next to your work. The file and the amounts you entered stay."
-   ],
-   [
-    "n",
-    "Statement: add a row",
-    "If a statement is not read completely, you see how much is missing to match the bank totals. The missing payment can be entered."
-   ],
-   [
-    "f",
-    "Excise on tonnes and kilograms",
-    "In 0.10.3 weight was converted to litres, but the law has a separate rate per tonne. It is now used and no density is needed. Check excise by weight calculated in 0.10.3 again."
    ]
   ]
  }
